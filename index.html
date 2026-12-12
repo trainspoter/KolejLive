@@ -232,6 +232,121 @@ function updateRailways() {
 map.on('zoomend', updateRailways);
 
 // WYSZUKIWANIE MIAST
+    const trains = [
+
+    {
+
+        number: "IC 1510",
+
+        type: "Pasażerski",
+
+        delay: "Punktualny",
+
+        position: [52.2297, 21.0122],
+
+        color: "#35D6A0"
+
+    },
+
+    {
+
+        number: "IC 7316",
+
+        type: "Pasażerski",
+
+        delay: "Opóźnienie 12 min",
+
+        position: [50.0647, 19.9450],
+
+        color: "#35D6A0"
+
+    },
+
+    {
+
+        number: "T 45678",
+
+        type: "Towarowy",
+
+        delay: "Punktualny",
+
+        position: [51.1079, 17.0385],
+
+        color: "#F0B45A"
+
+    },
+
+    {
+
+        number: "T 54321",
+
+        type: "Towarowy",
+
+        delay: "Opóźnienie 8 min",
+
+        position: [50.2649, 19.0238],
+
+        color: "#F0B45A"
+
+    }
+
+];
+
+trains.forEach(train => {
+
+    const marker = L.marker(train.position, {
+
+        icon: L.divIcon({
+
+            className: "",
+
+            html: `
+
+                <div style="
+
+                    width:18px;
+
+                    height:18px;
+
+                    background:${train.color};
+
+                    border:3px solid white;
+
+                    border-radius:50%;
+
+                    box-shadow:0 0 12px ${train.color};
+
+                "></div>
+
+            `,
+
+            iconSize: [18,18],
+
+            iconAnchor: [9,9]
+
+        })
+
+    }).addTo(map);
+
+    marker.bindPopup(`
+
+        <div style="min-width:150px">
+
+            <b>${train.number}</b><br>
+
+            Rodzaj: ${train.type}<br>
+
+            Status: ${train.delay}
+
+            <br><br>
+
+            <small>TRYB DEMONSTRACYJNY</small>
+
+        </div>
+
+    `);
+
+});
 
 function searchCity() {
     const city = document.getElementById('city').value.trim();
