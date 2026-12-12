@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>KolejLive – Mapa kolejowa</title>
+<title>KolejLive</title>
 
 <link rel="stylesheet"
 href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -20,7 +19,6 @@ body {
     background: #101820;
     color: white;
     font-family: Arial, sans-serif;
-    overflow: hidden;
 }
 
 header {
@@ -31,14 +29,11 @@ header {
     justify-content: space-between;
     padding: 0 20px;
     border-bottom: 1px solid #293744;
-    position: relative;
-    z-index: 1000;
 }
 
 .logo {
     font-size: 23px;
     font-weight: bold;
-    letter-spacing: 1px;
 }
 
 .logo span {
@@ -56,18 +51,12 @@ header {
     background: #17212b;
 }
 
-.leaflet-tile.base-map {
-    filter: brightness(0.65) invert(1)
-            hue-rotate(180deg) saturate(0.55);
-}
-
 .search {
     position: absolute;
     top: 82px;
     left: 15px;
     z-index: 1000;
-    width: 270px;
-    max-width: calc(100% - 30px);
+    width: 260px;
     background: #192631;
     padding: 12px;
     border-radius: 12px;
@@ -81,18 +70,16 @@ header {
     border: 1px solid #405363;
     border-radius: 7px;
     color: white;
-    font-size: 14px;
-    outline: none;
 }
 
 .search button {
     width: 100%;
     margin-top: 8px;
     padding: 10px;
-    border: none;
-    border-radius: 7px;
     background: #43d6a5;
     color: #101820;
+    border: none;
+    border-radius: 7px;
     font-weight: bold;
     cursor: pointer;
 }
@@ -103,7 +90,6 @@ header {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    border-top: 1px solid #293744;
 }
 
 .bottom button {
@@ -114,35 +100,34 @@ header {
     cursor: pointer;
 }
 
-.bottom button.active {
-    color: #43d6a5;
+.train-popup {
+    color: #17212b;
+    min-width: 150px;
 }
 
-.train-marker {
-    width: 17px;
-    height: 17px;
-    background: #43d6a5;
-    border: 2px solid white;
-    border-radius: 50%;
-    box-shadow: 0 0 12px #43d6a5;
+.train-popup strong {
+    font-size: 16px;
 }
 
-.leaflet-popup-content-wrapper,
-.leaflet-popup-tip {
+.legend {
+    position: absolute;
+    bottom: 75px;
+    right: 12px;
+    z-index: 1000;
     background: #192631;
-    color: white;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 12px;
+    line-height: 23px;
+    box-shadow: 0 3px 12px #0008;
 }
 
-.leaflet-control-zoom a {
-    background: #192631 !important;
-    color: white !important;
-    border-color: #405363 !important;
+.dot-green {
+    color: #35D6A0;
 }
 
-@media (max-width: 600px) {
-    .search {
-        width: 220px;
-    }
+.dot-orange {
+    color: #F0B45A;
 }
 </style>
 </head>
@@ -161,8 +146,13 @@ header {
 
 <div id="map"></div>
 
+<div class="legend">
+    <div><span class="dot-green">●</span> Pasażerskie</div>
+    <div><span class="dot-orange">●</span> Towarowe</div>
+</div>
+
 <div class="bottom">
-    <button class="active" onclick="showMap()">🗺️ Mapa</button>
+    <button onclick="showMap()">🗺️ Mapa</button>
     <button onclick="showTrains()">🚆 Pociągi</button>
     <button onclick="showStations()">🚉 Stacje</button>
 </div>
@@ -171,49 +161,41 @@ header {
 
 <script>
 
-// TWORZENIE MAPY
+// MAPA
 
 const map = L.map('map', {
     center: [51.5, 18.5],
     zoom: 6,
     minZoom: 5,
-    maxZoom: 19,
-    zoomControl: true
+    maxZoom: 19
 });
 
-// GRANICE MAPY
-
-const bounds = L.latLngBounds(
+map.setMaxBounds([
     [47.8, 11.5],
     [56.5, 25.0]
-);
+]);
 
-map.setMaxBounds(bounds);
-
-// DARMOWA MAPA BEZ KLUCZA API
+// PODKŁAD MAPY
 
 L.tileLayer(
     'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
     {
-        attribution: '&copy; OpenStreetMap contributors',
-        maxZoom: 19,
-        className: 'base-map'
+        attribution: '&copy; OpenStreetMap',
+        maxZoom: 19
     }
 ).addTo(map);
 
-// WARSTWA TORÓW KOLEJOWYCH
+// TORY KOLEJOWE
 
 const railwayLayer = L.tileLayer(
     'https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png',
     {
-        attribution: '&copy; OpenRailwayMap contributors',
+        attribution: '&copy; OpenRailwayMap',
         subdomains: 'abc',
         maxZoom: 19,
         opacity: 0.3
     }
 ).addTo(map);
-
-// ZMIANA WIDOCZNOŚCI TORÓW
 
 function updateRailways() {
     const zoom = map.getZoom();
@@ -231,8 +213,82 @@ function updateRailways() {
 
 map.on('zoomend', updateRailways);
 
+// POCIĄGI DEMONSTRACYJNE
+
+const trains = [
+    {
+        number: "IC 1510",
+        type: "Pasażerski",
+        status: "Punktualny",
+        city: "Warszawa",
+        lat: 52.2297,
+        lon: 21.0122,
+        color: "#35D6A0"
+    },
+    {
+        number: "IC 7316",
+        type: "Pasażerski",
+        status: "Opóźnienie 12 min",
+        city: "Kraków",
+        lat: 50.0647,
+        lon: 19.9450,
+        color: "#35D6A0"
+    },
+    {
+        number: "T 45678",
+        type: "Towarowy",
+        status: "Punktualny",
+        city: "Wrocław",
+        lat: 51.1079,
+        lon: 17.0385,
+        color: "#F0B45A"
+    },
+    {
+        number: "T 54321",
+        type: "Towarowy",
+        status: "Opóźnienie 8 min",
+        city: "Katowice",
+        lat: 50.2649,
+        lon: 19.0238,
+        color: "#F0B45A"
+    }
+];
+
+// DODAWANIE POCIĄGÓW DO MAPY
+
+const trainMarkers = [];
+
+trains.forEach(train => {
+
+    const marker = L.circleMarker(
+        [train.lat, train.lon],
+        {
+            radius: 9,
+            color: "#FFFFFF",
+            weight: 2,
+            fillColor: train.color,
+            fillOpacity: 1
+        }
+    );
+
+    marker.addTo(map);
+
+    marker.bindPopup(`
+        <div class="train-popup">
+            <strong>${train.number}</strong>
+            <hr>
+            Rodzaj: ${train.type}<br>
+            Miasto: ${train.city}<br>
+            Status: ${train.status}
+            <hr>
+            <small>DANE DEMONSTRACYJNE</small>
+        </div>
+    `);
+
+    trainMarkers.push(marker);
+});
+
 // WYSZUKIWANIE MIAST
-    
 
 function searchCity() {
     const city = document.getElementById('city').value.trim();
@@ -251,151 +307,35 @@ function searchCity() {
                 13
             );
         } else {
-            alert('Nie znaleziono miasta lub stacji.');
+            alert('Nie znaleziono miasta.');
         }
     })
-    .catch(() => {
-        alert('Nie udało się połączyć z wyszukiwarką.');
-    });
+    .catch(() => alert('Błąd wyszukiwania.'));
 }
-const trains = [
-
-    {
-
-        number: "IC 1510",
-
-        type: "Pasażerski",
-
-        delay: "Punktualny",
-
-        position: [52.2297, 21.0122],
-
-        color: "#35D6A0"
-
-    },
-
-    {
-
-        number: "IC 7316",
-
-        type: "Pasażerski",
-
-        delay: "Opóźnienie 12 min",
-
-        position: [50.0647, 19.9450],
-
-        color: "#35D6A0"
-
-    },
-
-    {
-
-        number: "T 45678",
-
-        type: "Towarowy",
-
-        delay: "Punktualny",
-
-        position: [51.1079, 17.0385],
-
-        color: "#F0B45A"
-
-    },
-
-    {
-
-        number: "T 54321",
-
-        type: "Towarowy",
-
-        delay: "Opóźnienie 8 min",
-
-        position: [50.2649, 19.0238],
-
-        color: "#F0B45A"
-
-    }
-
-];
-
-trains.forEach(train => {
-
-    const marker = L.marker(train.position, {
-
-        icon: L.divIcon({
-
-            className: "",
-
-            html: `
-
-                <div style="
-
-                    width:18px;
-
-                    height:18px;
-
-                    background:${train.color};
-
-                    border:3px solid white;
-
-                    border-radius:50%;
-
-                    box-shadow:0 0 12px ${train.color};
-
-                "></div>
-
-            `,
-
-            iconSize: [18,18],
-
-            iconAnchor: [9,9]
-
-        })
-
-    }).addTo(map);
-
-    marker.bindPopup(`
-
-        <div style="min-width:150px">
-
-            <b>${train.number}</b><br>
-
-            Rodzaj: ${train.type}<br>
-
-            Status: ${train.delay}
-
-            <br><br>
-
-            <small>TRYB DEMONSTRACYJNY</small>
-
-        </div>
-
-    `);
-
-});
-// WYSZUKIWANIE PO ENTERZE
 
 document.getElementById('city').addEventListener(
     'keydown',
-    function(event) {
-        if (event.key === 'Enter') {
-            searchCity();
-        }
+    event => {
+        if (event.key === 'Enter') searchCity();
     }
 );
 
-// NAWIGACJA
+// DOLNE MENU
 
 function showMap() {
+    map.closePopup();
     map.setView([51.5, 18.5], 6);
 }
 
 function showTrains() {
-    alert('Prawdziwe dane pociągów dodamy w kolejnym etapie.');
+    if (trainMarkers.length > 0) {
+        const group = L.featureGroup(trainMarkers);
+        map.fitBounds(group.getBounds().pad(0.5));
+    }
 }
 
 function showStations() {
-    alert('Wyszukiwarkę stacji rozbudujemy w kolejnym etapie.');
+    alert('Wyszukiwarkę stacji rozbudujemy wkrótce!');
 }
 
 </script>
