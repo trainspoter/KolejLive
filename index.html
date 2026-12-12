@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KolejLive – Mapa kolejowa</title>
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101820;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+header {
+    height: 65px;
+    background: #151f2a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    border-bottom: 1px solid #293744;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #43d6a5;
+}
+
+.status {
+    color: #43d6a5;
+    font-size: 12px;
+}
+
+#map {
+    height: calc(100dvh - 125px);
+    width: 100%;
+    background: #17212b;
+}
+
+.leaflet-tile.base-map {
+    filter: brightness(0.65) invert(1)
+            hue-rotate(180deg) saturate(0.55);
+}
+
+.search {
+    position: absolute;
+    top: 82px;
+    left: 15px;
+    z-index: 1000;
+    width: 270px;
+    max-width: calc(100% - 30px);
+    background: #192631;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px #0008;
+}
+
+.search input {
+    width: 100%;
+    padding: 12px;
+    background: #263643;
+    border: 1px solid #405363;
+    border-radius: 7px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.search button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    background: #43d6a5;
+    color: #101820;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bottom {
+    height: 60px;
+    background: #151f2a;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #293744;
+}
+
+.bottom button {
+    background: none;
+    border: none;
+    color: #aebbc7;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.bottom button.active {
+    color: #43d6a5;
+}
+
+.train-marker {
+    width: 17px;
+    height: 17px;
+    background: #43d6a5;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #43d6a5;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+    background: #192631;
+    color: white;
+}
+
+.leaflet-control-zoom a {
+    background: #192631 !important;
+    color: white !important;
+    border-color: #405363 !important;
+}
+
+@media (max-width: 600px) {
+    .search {
+        width: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KOLEJ<span>LIVE</span></div>
+    <div class="status">● MAPA KOLEJOWA</div>
+</header>
+
+<div class="search">
+    <input id="city" placeholder="Szukaj miasta lub stacji...">
+    <button onclick="searchCity()">SZUKAJ</button>
+</div>
+
+<div id="map"></div>
+
+<div class="bottom">
+    <button class="active" onclick="showMap()">🗺️ Mapa</button>
+    <button onclick="showTrains()">🚆 Pociągi</button>
+    <button onclick="showStations()">🚉 Stacje</button>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+
+// TWORZENIE MAPY
+
+const map = L.map('map', {
+    center: [51.5, 18.5],
+    zoom: 6,
+    minZoom: 5,
+    maxZoom: 19,
+    zoomControl: true
+});
+
+// GRANICE MAPY
+
+const bounds = L.latLngBounds(
+    [47.8, 11.5],
+    [56.5, 25.0]
+);
+
+map.setMaxBounds(bounds);
+
+// DARMOWA MAPA BEZ KLUCZA API
+
+L.tileLayer(
+    'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+    {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19,
+        className: 'base-map'
+    }
+).addTo(map);
+
+// WARSTWA TORÓW KOLEJOWYCH
+
+const railwayLayer = L.tileLayer(
+    'https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png',
+    {
+        attribution: '&copy; OpenRailwayMap contributors',
+        subdomains: 'abc',
+        maxZoom: 19,
+        opacity: 0.3
+    }
+).addTo(map);
+
+// ZMIANA WIDOCZNOŚCI TORÓW
+
+function updateRailways() {
+    const zoom = map.getZoom();
+
+    if (zoom <= 6) {
+        railwayLayer.setOpacity(0.22);
+    } else if (zoom <= 9) {
+        railwayLayer.setOpacity(0.48);
+    } else if (zoom <= 12) {
+        railwayLayer.setOpacity(0.7);
+    } else {
+        railwayLayer.setOpacity(0.95);
+    }
+}
+
+map.on('zoomend', updateRailways);
+
+// WYSZUKIWANIE MIAST
+
+function searchCity() {
+    const city = document.getElementById('city').value.trim();
+
+    if (!city) return;
+
+    fetch(
+        'https://nominatim.openstreetmap.org/search?format=json&countrycodes=pl,cz&q='
+        + encodeURIComponent(city)
+    )
+    .then(response => response.json())
+    .then(data => {
+        if (data.length > 0) {
+            map.flyTo(
+                [Number(data[0].lat), Number(data[0].lon)],
+                13
+            );
+        } else {
+            alert('Nie znaleziono miasta lub stacji.');
+        }
+    })
+    .catch(() => {
+        alert('Nie udało się połączyć z wyszukiwarką.');
+    });
+}
+
+// WYSZUKIWANIE PO ENTERZE
+
+document.getElementById('city').addEventListener(
+    'keydown',
+    function(event) {
+        if (event.key === 'Enter') {
+            searchCity();
+        }
+    }
+);
+
+// NAWIGACJA
+
+function showMap() {
+    map.setView([51.5, 18.5], 6);
+}
+
+function showTrains() {
+    alert('Prawdziwe dane pociągów dodamy w kolejnym etapie.');
+}
+
+function showStations() {
+    alert('Wyszukiwarkę stacji rozbudujemy w kolejnym etapie.');
+}
+
+</script>
+
+</body>
+</html>
