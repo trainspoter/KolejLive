@@ -232,7 +232,33 @@ function updateRailways() {
 map.on('zoomend', updateRailways);
 
 // WYSZUKIWANIE MIAST
-    const trains = [
+    
+
+function searchCity() {
+    const city = document.getElementById('city').value.trim();
+
+    if (!city) return;
+
+    fetch(
+        'https://nominatim.openstreetmap.org/search?format=json&countrycodes=pl,cz&q='
+        + encodeURIComponent(city)
+    )
+    .then(response => response.json())
+    .then(data => {
+        if (data.length > 0) {
+            map.flyTo(
+                [Number(data[0].lat), Number(data[0].lon)],
+                13
+            );
+        } else {
+            alert('Nie znaleziono miasta lub stacji.');
+        }
+    })
+    .catch(() => {
+        alert('Nie udało się połączyć z wyszukiwarką.');
+    });
+}
+const trains = [
 
     {
 
@@ -347,32 +373,6 @@ trains.forEach(train => {
     `);
 
 });
-
-function searchCity() {
-    const city = document.getElementById('city').value.trim();
-
-    if (!city) return;
-
-    fetch(
-        'https://nominatim.openstreetmap.org/search?format=json&countrycodes=pl,cz&q='
-        + encodeURIComponent(city)
-    )
-    .then(response => response.json())
-    .then(data => {
-        if (data.length > 0) {
-            map.flyTo(
-                [Number(data[0].lat), Number(data[0].lon)],
-                13
-            );
-        } else {
-            alert('Nie znaleziono miasta lub stacji.');
-        }
-    })
-    .catch(() => {
-        alert('Nie udało się połączyć z wyszukiwarką.');
-    });
-}
-
 // WYSZUKIWANIE PO ENTERZE
 
 document.getElementById('city').addEventListener(
