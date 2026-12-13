@@ -3,131 +3,144 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KolejLive</title>
+<title>PolRail – Radar kolejowy</title>
 
 <link rel="stylesheet"
 href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
-    background: #101820;
-    color: white;
-    font-family: Arial, sans-serif;
+  margin: 0;
+  background: #101722;
+  color: white;
+  font-family: Arial, sans-serif;
 }
 
 header {
-    height: 65px;
-    background: #151f2a;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 20px;
-    border-bottom: 1px solid #293744;
+  background: #172333;
+  padding: 17px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #29394c;
 }
 
 .logo {
-    font-size: 23px;
-    font-weight: bold;
-}
-
-.logo span {
-    color: #43d6a5;
-}
-
-.status {
-    color: #43d6a5;
-    font-size: 12px;
-}
-
-#map {
-    height: calc(100dvh - 125px);
-    width: 100%;
-    background: #17212b;
+  font-size: 25px;
+  font-weight: bold;
+  color: #48a5ff;
 }
 
 .search {
-    position: absolute;
-    top: 82px;
-    left: 15px;
-    z-index: 1000;
-    width: 260px;
-    background: #192631;
-    padding: 12px;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px #0008;
+  flex: 1;
+  max-width: 550px;
+  display: flex;
+  gap: 8px;
 }
 
-.search input {
-    width: 100%;
-    padding: 12px;
-    background: #263643;
-    border: 1px solid #405363;
-    border-radius: 7px;
-    color: white;
+input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid #34465c;
+  background: #243449;
+  color: white;
+  outline: none;
 }
 
-.search button {
-    width: 100%;
-    margin-top: 8px;
-    padding: 10px;
-    background: #43d6a5;
-    color: #101820;
-    border: none;
-    border-radius: 7px;
-    font-weight: bold;
-    cursor: pointer;
+button {
+  background: #2585ed;
+  color: white;
+  border: 0;
+  padding: 12px 17px;
+  border-radius: 9px;
+  cursor: pointer;
 }
 
-.bottom {
-    height: 60px;
-    background: #151f2a;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+main {
+  max-width: 1450px;
+  margin: auto;
+  padding: 20px;
 }
 
-.bottom button {
-    background: none;
-    border: none;
-    color: #aebbc7;
-    font-size: 13px;
-    cursor: pointer;
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 17px;
 }
 
-.train-popup {
-    color: #17212b;
-    min-width: 150px;
+.stat {
+  background: #1b293b;
+  padding: 17px;
+  border-radius: 12px;
 }
 
-.train-popup strong {
-    font-size: 16px;
+.stat strong {
+  display: block;
+  font-size: 24px;
+  margin-top: 7px;
+}
+
+.mapbox {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #34465c;
+}
+
+#map {
+  width: 100%;
+  height: 520px;
 }
 
 .legend {
-    position: absolute;
-    bottom: 75px;
-    right: 12px;
-    z-index: 1000;
-    background: #192631;
-    padding: 12px;
-    border-radius: 9px;
-    font-size: 12px;
-    line-height: 23px;
-    box-shadow: 0 3px 12px #0008;
+  display: flex;
+  gap: 20px;
+  padding: 14px;
+  background: #1b293b;
+  flex-wrap: wrap;
 }
 
-.dot-green {
-    color: #35D6A0;
+.dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin-right: 6px;
 }
 
-.dot-orange {
-    color: #F0B45A;
+.blue { background: #2585ff; }
+.red { background: #ef4444; }
+
+.section-title {
+  margin: 24px 0 12px;
+}
+
+.train {
+  background: #1b293b;
+  border: 1px solid #34465c;
+  padding: 15px;
+  border-radius: 11px;
+  margin-bottom: 9px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.muted { color: #9aacc2; font-size: 13px; }
+.status { color: #5cdb9b; }
+.warning { color: #ffb84d; }
+
+@media(max-width: 650px) {
+  header { align-items: stretch; }
+  .search { max-width: none; }
+  .stats { grid-template-columns: 1fr; }
+  #map { height: 430px; }
 }
 </style>
 </head>
@@ -135,210 +148,228 @@ header {
 <body>
 
 <header>
-    <div class="logo">KOLEJ<span>LIVE</span></div>
-    <div class="status">● MAPA KOLEJOWA</div>
+  <div class="logo">🚆 PolRail</div>
+
+  <div class="search">
+    <input id="searchInput"
+      placeholder="Szukaj stacji, pociągu lub numeru...">
+    <button onclick="searchTrain()">Szukaj</button>
+  </div>
 </header>
 
-<div class="search">
-    <input id="city" placeholder="Szukaj miasta lub stacji...">
-    <button onclick="searchCity()">SZUKAJ</button>
+<main>
+
+<div class="stats">
+  <div class="stat">
+    <span class="muted">Pociągi pasażerskie</span>
+    <strong id="passengerCount">—</strong>
+  </div>
+  <div class="stat">
+    <span class="muted">Pociągi towarowe</span>
+    <strong id="freightCount">—</strong>
+  </div>
+  <div class="stat">
+    <span class="muted">Ostatnia aktualizacja</span>
+    <strong id="updateTime" style="font-size:17px">Oczekiwanie</strong>
+  </div>
 </div>
 
-<div id="map"></div>
-
-<div class="legend">
-    <div><span class="dot-green">●</span> Pasażerskie</div>
-    <div><span class="dot-orange">●</span> Towarowe</div>
+<div class="mapbox">
+  <div id="map"></div>
+  <div class="legend">
+    <span><i class="dot blue"></i>Pasażerskie</span>
+    <span><i class="dot red"></i>Towarowe</span>
+    <span>⚪ Brak potwierdzonych danych</span>
+  </div>
 </div>
 
-<div class="bottom">
-    <button onclick="showMap()">🗺️ Mapa</button>
-    <button onclick="showTrains()">🚆 Pociągi</button>
-    <button onclick="showStations()">🚉 Stacje</button>
+<h3 class="section-title">🚆 Pociągi na mapie</h3>
+<div id="trainList">
+  <div class="train">
+    <span>Oczekiwanie na dane kolejowe...</span>
+  </div>
 </div>
+
+<h3 class="section-title">⚙️ Połączenie z API</h3>
+<div class="stat">
+  <p class="muted">
+    Wpisz swój klucz API PKP PLK, jeśli masz już dostęp.
+    Sam klucz nie wystarczy — potrzebny jest również właściwy
+    adres API i format danych.
+  </p>
+  <input id="apiKey" type="password"
+    placeholder="Wklej tutaj swój klucz API">
+  <br><br>
+  <button onclick="saveKey()">Zapisz klucz</button>
+  <p id="apiMessage" class="muted">
+    API nie jest jeszcze podłączone.
+  </p>
+</div>
+
+</main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <script>
+// MAPA POLSKI
 
-// MAPA
-
-const map = L.map('map', {
-    center: [51.5, 18.5],
-    zoom: 6,
-    minZoom: 5,
-    maxZoom: 19
-});
-
-map.setMaxBounds([
-    [47.8, 11.5],
-    [56.5, 25.0]
-]);
-
-// PODKŁAD MAPY
+const map = L.map('map').setView([52.1, 19.4], 6);
 
 L.tileLayer(
-    'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
-    {
-        attribution: '&copy; OpenStreetMap',
-        maxZoom: 19
-    }
+ 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+ {
+   attribution: '&copy; OpenStreetMap'
+ }
 ).addTo(map);
 
-// TORY KOLEJOWE
+// DODATKOWE LINIE KOLEJOWE Z OPENSTREETMAP
 
-const railwayLayer = L.tileLayer(
-    'https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png',
-    {
-        attribution: '&copy; OpenRailwayMap',
-        subdomains: 'abc',
-        maxZoom: 19,
-        opacity: 0.3
-    }
-).addTo(map);
+let railwayLayer = L.layerGroup().addTo(map);
 
-function updateRailways() {
-    const zoom = map.getZoom();
+async function loadRailways() {
+  const bounds = map.getBounds();
+  const query = `
+    [out:json][timeout:25];
+    way["railway"="rail"]
+    (${bounds.getSouth()},${bounds.getWest()},
+     ${bounds.getNorth()},${bounds.getEast()});
+    out geom;
+  `;
 
-    if (zoom <= 6) {
-        railwayLayer.setOpacity(0.22);
-    } else if (zoom <= 9) {
-        railwayLayer.setOpacity(0.48);
-    } else if (zoom <= 12) {
-        railwayLayer.setOpacity(0.7);
-    } else {
-        railwayLayer.setOpacity(0.95);
-    }
-}
-
-map.on('zoomend', updateRailways);
-
-// POCIĄGI DEMONSTRACYJNE
-
-const trains = [
-    {
-        number: "IC 1510",
-        type: "Pasażerski",
-        status: "Punktualny",
-        city: "Warszawa",
-        lat: 52.2297,
-        lon: 21.0122,
-        color: "#35D6A0"
-    },
-    {
-        number: "IC 7316",
-        type: "Pasażerski",
-        status: "Opóźnienie 12 min",
-        city: "Kraków",
-        lat: 50.0647,
-        lon: 19.9450,
-        color: "#35D6A0"
-    },
-    {
-        number: "T 45678",
-        type: "Towarowy",
-        status: "Punktualny",
-        city: "Wrocław",
-        lat: 51.1079,
-        lon: 17.0385,
-        color: "#F0B45A"
-    },
-    {
-        number: "T 54321",
-        type: "Towarowy",
-        status: "Opóźnienie 8 min",
-        city: "Katowice",
-        lat: 50.2649,
-        lon: 19.0238,
-        color: "#F0B45A"
-    }
-];
-
-// DODAWANIE POCIĄGÓW DO MAPY
-
-const trainMarkers = [];
-
-trains.forEach(train => {
-
-    const marker = L.circleMarker(
-        [train.lat, train.lon],
-        {
-            radius: 9,
-            color: "#FFFFFF",
-            weight: 2,
-            fillColor: train.color,
-            fillOpacity: 1
-        }
+  try {
+    const response = await fetch(
+      'https://overpass-api.de/api/interpreter',
+      { method: 'POST', body: query }
     );
 
-    marker.addTo(map);
+    const data = await response.json();
+    railwayLayer.clearLayers();
+
+    data.elements.forEach(way => {
+      if (!way.geometry) return;
+
+      const coords = way.geometry.map(p => [p.lat, p.lon]);
+
+      L.polyline(coords, {
+        color: '#e5a84b',
+        weight: 3,
+        opacity: 0.9
+      }).addTo(railwayLayer);
+    });
+
+  } catch (error) {
+    console.log('Nie udało się pobrać torów:', error);
+  }
+}
+
+let railTimer;
+map.on('moveend', () => {
+  clearTimeout(railTimer);
+  railTimer = setTimeout(loadRailways, 700);
+});
+loadRailways();
+
+// TU BĘDĄ PRAWDZIWE DANE POCIĄGÓW
+// Nie dodajemy fikcyjnych pociągów jako prawdziwych.
+
+let trainMarkers = [];
+
+function clearTrains() {
+  trainMarkers.forEach(marker => map.removeLayer(marker));
+  trainMarkers = [];
+}
+
+function showTrains(trains) {
+  clearTrains();
+
+  document.getElementById('passengerCount').textContent =
+    trains.filter(t => t.type === 'passenger').length;
+
+  document.getElementById('freightCount').textContent =
+    trains.filter(t => t.type === 'freight').length;
+
+  document.getElementById('updateTime').textContent =
+    new Date().toLocaleTimeString('pl-PL');
+
+  const list = document.getElementById('trainList');
+  list.innerHTML = '';
+
+  trains.forEach(train => {
+    const color = train.type === 'freight' ? '#ef4444' : '#2585ff';
+
+    const marker = L.circleMarker(
+      [train.lat, train.lon],
+      {
+        radius: 8,
+        color: '#ffffff',
+        weight: 2,
+        fillColor: color,
+        fillOpacity: 1
+      }
+    ).addTo(map);
 
     marker.bindPopup(`
-        <div class="train-popup">
-            <strong>${train.number}</strong>
-            <hr>
-            Rodzaj: ${train.type}<br>
-            Miasto: ${train.city}<br>
-            Status: ${train.status}
-            <hr>
-            <small>DANE DEMONSTRACYJNE</small>
-        </div>
+      <b>${train.number || 'Brak numeru'}</b><br>
+      ${train.operator || 'Brak przewoźnika'}<br>
+      ${train.route || 'Brak trasy'}<br>
+      ${train.delay ?? 'Brak danych o opóźnieniu'}
     `);
 
     trainMarkers.push(marker);
-});
 
-// WYSZUKIWANIE MIAST
+    const row = document.createElement('div');
+    row.className = 'train';
+    row.innerHTML = `
+      <div>
+        <b>${train.number || 'Brak numeru'}</b>
+        <div class="muted">${train.operator || ''}</div>
+        <div class="muted">${train.route || ''}</div>
+      </div>
+      <div>${train.delay ?? 'Brak danych o opóźnieniu'}</div>
+    `;
 
-function searchCity() {
-    const city = document.getElementById('city').value.trim();
+    row.onclick = () => {
+      map.setView([train.lat, train.lon], 12);
+      marker.openPopup();
+    };
 
-    if (!city) return;
-
-    fetch(
-        'https://nominatim.openstreetmap.org/search?format=json&countrycodes=pl,cz&q='
-        + encodeURIComponent(city)
-    )
-    .then(response => response.json())
-    .then(data => {
-        if (data.length > 0) {
-            map.flyTo(
-                [Number(data[0].lat), Number(data[0].lon)],
-                13
-            );
-        } else {
-            alert('Nie znaleziono miasta.');
-        }
-    })
-    .catch(() => alert('Błąd wyszukiwania.'));
+    list.appendChild(row);
+  });
 }
 
-document.getElementById('city').addEventListener(
-    'keydown',
-    event => {
-        if (event.key === 'Enter') searchCity();
-    }
-);
+function searchTrain() {
+  const value = document.getElementById('searchInput')
+    .value.toLowerCase().trim();
 
-// DOLNE MENU
+  const found = trainMarkers.find(marker =>
+    marker.getPopup().getContent().toLowerCase().includes(value)
+  );
 
-function showMap() {
-    map.closePopup();
-    map.setView([51.5, 18.5], 6);
+  if (found) {
+    map.setView(found.getLatLng(), 12);
+    found.openPopup();
+  } else {
+    alert('Nie znaleziono pociągu. Wyszukiwanie stacji wymaga osobnego połączenia z bazą stacji.');
+  }
 }
 
-function showTrains() {
-    if (trainMarkers.length > 0) {
-        const group = L.featureGroup(trainMarkers);
-        map.fitBounds(group.getBounds().pad(0.5));
-    }
-}
+// ZAPIS KLUCZA NA CZAS TEJ SESJI
 
-function showStations() {
-    alert('Wyszukiwarkę stacji rozbudujemy wkrótce!');
+function saveKey() {
+  const key = document.getElementById('apiKey').value.trim();
+
+  if (!key) {
+    document.getElementById('apiMessage').textContent =
+      'Wpisz klucz API.';
+    return;
+  }
+
+  sessionStorage.setItem('polrail_api_key', key);
+
+  document.getElementById('apiMessage').textContent =
+    'Klucz zapisany w tej sesji. API wymaga jeszcze skonfigurowania.';
 }
 
 </script>
-
 </body>
 </html>
