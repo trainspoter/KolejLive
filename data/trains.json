@@ -1,0 +1,5202 @@
+[
+  {
+    "number": "937",
+    "agency": "Koleje Mazowieckie",
+    "from": "Modlin",
+    "to": "Lotnisko Modlin",
+    "lat": 52.443876541508516,
+    "lon": 20.68841837136513,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50931",
+    "agency": "Arriva RP",
+    "from": "Brodnica",
+    "to": "Jabłonowo Pomorskie",
+    "lat": 53.26925460575098,
+    "lon": 19.394919519988775,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50958/9",
+    "agency": "Arriva RP",
+    "from": "Sierpc",
+    "to": "Toruń Główny",
+    "lat": 52.86044689269167,
+    "lon": 19.14864298922164,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55744",
+    "agency": "Arriva RP",
+    "from": "Czersk",
+    "to": "Bydgoszcz Główna",
+    "lat": 53.1597403833189,
+    "lon": 18.008453528858126,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50448/9",
+    "agency": "Arriva RP",
+    "from": "Grudziądz",
+    "to": "Bydgoszcz Główna",
+    "lat": 53.49358060485759,
+    "lon": 18.461034466830192,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50984/5",
+    "agency": "Arriva RP",
+    "from": "Toruń Główny",
+    "to": "Skępe",
+    "lat": 52.855964514980606,
+    "lon": 19.19094211130185,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50261",
+    "agency": "Arriva RP",
+    "from": "Bydgoszcz Główna",
+    "to": "Chojnice",
+    "lat": 53.680956075027524,
+    "lon": 17.60689850715193,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55926",
+    "agency": "Arriva RP",
+    "from": "Czersk",
+    "to": "Laskowice Pomorskie",
+    "lat": 53.62639453766852,
+    "lon": 18.243004075244965,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50850",
+    "agency": "Arriva RP",
+    "from": "Grudziądz",
+    "to": "Toruń Główny",
+    "lat": 53.447872256766495,
+    "lon": 18.732095374632152,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50809",
+    "agency": "Arriva RP",
+    "from": "Toruń Główny",
+    "to": "Grudziądz",
+    "lat": 53.13839567871507,
+    "lon": 18.62090833969511,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "46 Berlin-Warszawa-Express (Ex01)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Berlin Hauptbahnhof",
+    "lat": 52.223913057909435,
+    "lon": 20.120184667171376,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "82104/5 Mewa (P33)",
+    "agency": "PKP Intercity",
+    "from": "Świnoujście",
+    "to": "Chełm",
+    "lat": 52.145722841851246,
+    "lon": 19.75336487848753,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61100/1 Orzeszkowa (P13)",
+    "agency": "PKP Intercity",
+    "from": "Szklarska Poręba Górna",
+    "to": "Warszawa Wschodnia",
+    "lat": 50.849409234322344,
+    "lon": 15.567852959915522,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "18130/1 Staszic (P34)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Kołobrzeg",
+    "lat": 53.83718176162513,
+    "lon": 16.374804744929445,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "56 Wawel (Px51)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Berlin Hauptbahnhof",
+    "lat": 51.135076045053644,
+    "lon": 16.75939817425557,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "54104/5 Doker (P11)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Katowice",
+    "lat": 51.789024582483904,
+    "lon": 19.409902098710617,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "45100/1 Hutnik (P11)",
+    "agency": "PKP Intercity",
+    "from": "Bielsko-Biała Główna",
+    "to": "Gdynia Główna",
+    "lat": 53.25449450832576,
+    "lon": 18.14724824365524,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "33104/5 Wit Stwosz (P30)",
+    "agency": "PKP Intercity",
+    "from": "Krynica-Zdrój",
+    "to": "Kraków Główny",
+    "lat": 49.83716671635703,
+    "lon": 21.009753410815044,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53102/3 Flisak (P47)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Kraków Główny",
+    "lat": 53.47451559721469,
+    "lon": 18.79501736551096,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "32116/7 Kasztelan (P20)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Hrubieszów Miasto",
+    "lat": 50.55821549477409,
+    "lon": 22.49282493115921,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "63102/3 Sudety (P80)",
+    "agency": "PKP Intercity",
+    "from": "Jelenia Góra",
+    "to": "Kraków Główny",
+    "lat": 50.293371503957225,
+    "lon": 18.857156385179422,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "81114/5 Pobrzeże (P12)",
+    "agency": "PKP Intercity",
+    "from": "Kołobrzeg",
+    "to": "Łódź Fabryczna",
+    "lat": 54.37543017001039,
+    "lon": 16.730165990171855,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53130/1 Kormoran (P42)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Kraków Główny",
+    "lat": 51.2304742965874,
+    "lon": 20.995666319075823,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "8106/7",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.24736293036499,
+    "lon": 20.35673967232872,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "23102/3 Morcinek (P19)",
+    "agency": "PKP Intercity",
+    "from": "Lublin Główny",
+    "to": "Kraków Główny",
+    "lat": 51.42702705138102,
+    "lon": 21.282801759319668,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "57124/5 Pojezierze (P86)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Poznań Główny",
+    "lat": 53.09623383637417,
+    "lon": 18.753150403147917,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58104/5 Bryza (P81)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Szczecin Główny",
+    "lat": 54.32336965942316,
+    "lon": 16.571285980978875,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "262 Baltic Express (Px93)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Praha hlavní nádraží",
+    "lat": 52.3194471766152,
+    "lon": 16.860040368034966,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "31106/7 Marszałek Piłsudski (P30)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Warszawa Wschodnia",
+    "lat": 51.17296369842019,
+    "lon": 20.126330287453104,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60101 Pomorzanin (P03)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Jelenia Góra",
+    "lat": 51.067619614976365,
+    "lon": 16.937986802635894,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "3512/3 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Gdynia Główna",
+    "lat": 53.28646355487465,
+    "lon": 19.902291094554307,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61130/1 Nałkowska (P84)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Białystok",
+    "lat": 52.223488240274264,
+    "lon": 20.97997965753055,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43110/1 Rysianka (P82)",
+    "agency": "PKP Intercity",
+    "from": "Żywiec",
+    "to": "Kraków Główny",
+    "lat": 50.140125592033975,
+    "lon": 19.44164439966596,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "31114/5 San (P54)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Warszawa Wschodnia",
+    "lat": 51.3265030637273,
+    "lon": 21.14170083049715,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53100/1 Pomorzanin (P03)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Zakopane",
+    "lat": 50.881615391869,
+    "lon": 17.406909689893332,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51100/1 Orzyc (P25)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Białystok",
+    "lat": 53.17144289228462,
+    "lon": 22.064199841530197,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83110/1 Kossak (P10)",
+    "agency": "PKP Intercity",
+    "from": "Kołobrzeg",
+    "to": "Przemyśl Główny",
+    "lat": 52.920287515736305,
+    "lon": 16.92868844838083,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "62104/5 Bolko (P18)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Lublin Główny",
+    "lat": 50.74897998888723,
+    "lon": 18.945816333038625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "54112/3 Artus (P03)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Bielsko-Biała Główna",
+    "lat": 53.337011547835,
+    "lon": 18.254961561542668,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38104/5 Malczewski (P10)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Kołobrzeg",
+    "lat": 52.34686434639933,
+    "lon": 16.86522623272329,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "715 Ua02",
+    "agency": "PKP Intercity",
+    "from": "Київ-Пасажирськи",
+    "to": "Przemyśl Główny",
+    "lat": 49.955564483870106,
+    "lon": 29.395388087286126,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "35108/9 Witkacy (P91)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Gdynia Główna",
+    "lat": 50.22833325879799,
+    "lon": 19.3275310363787,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83124/5 Lajkonik (P31)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Kraków Główny",
+    "lat": 51.70228396416842,
+    "lon": 19.681308684332368,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38114/5 Matejko (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Szczecin Główny",
+    "lat": 49.83765452926917,
+    "lon": 22.75384148307334,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "114 Cracovia (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Praha hlavní nádraží",
+    "lat": 50.05583294446356,
+    "lon": 19.95814339053462,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38106/7 Zefir (P40)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Ustka",
+    "lat": 50.92991060962688,
+    "lon": 17.29937802194902,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "37104/5 Czarniecki (P89)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Poznań Główny",
+    "lat": 50.725605358409545,
+    "lon": 18.867390080812203,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "41106/7 Pilecki (P16)",
+    "agency": "PKP Intercity",
+    "from": "Żywiec",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.23610622628601,
+    "lon": 21.01904806689325,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38128/9 Lubomirski (P12)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Kołobrzeg",
+    "lat": 50.37198485665283,
+    "lon": 20.014573134620033,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "8300/1 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Kołobrzeg",
+    "to": "Kraków Główny",
+    "lat": 52.24564210852892,
+    "lon": 21.039077111953063,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "35100/1 Pomorzanin (P03)",
+    "agency": "PKP Intercity",
+    "from": "Zakopane",
+    "to": "Gdynia Główna",
+    "lat": 49.67859567667116,
+    "lon": 19.763073437928057,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83134/5 Zamoyski (P34)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Rzeszów Główny",
+    "lat": 52.80806011231149,
+    "lon": 18.806701280795746,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "132 Saxonia (Px52)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Leipzig Hauptbahnhof",
+    "lat": 51.444483947368425,
+    "lon": 14.04328539518701,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51114/5 Żeglarz (P92)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Łódź Fabryczna",
+    "lat": 54.42954297717925,
+    "lon": 18.565649894521375,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "13104/5 Wit Stwosz (P30)",
+    "agency": "PKP Intercity",
+    "from": "Białystok",
+    "to": "Zakopane",
+    "lat": 52.20123846410119,
+    "lon": 20.90512811349427,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83126/7 Osterwa (P29)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Kraków Główny",
+    "lat": 50.28979385332192,
+    "lon": 18.962597152800477,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "82106/7 Warta (P33)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Chełm",
+    "lat": 51.13899231835144,
+    "lon": 23.468940481529852,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "14104/5 Korfanty (P16)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Bielsko-Biała Główna",
+    "lat": 52.22930477835312,
+    "lon": 21.003668457963137,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "16124/5 Krasiński (P84)",
+    "agency": "PKP Intercity",
+    "from": "Białystok",
+    "to": "Wrocław Główny",
+    "lat": 51.51114475825,
+    "lon": 17.64402505814346,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5306/7 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Kraków Główny",
+    "lat": 53.92778210404,
+    "lon": 19.169453344560278,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "65104/5 Mieszko (Px93)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Gdynia Główna",
+    "lat": 54.369812919522516,
+    "lon": 18.623661582458546,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "45 Berlin-Warszawa-Express (Ex01)",
+    "agency": "PKP Intercity",
+    "from": "Berlin Hauptbahnhof",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.24451390778454,
+    "lon": 15.644790027846128,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "706 Ua02",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Київ-Пасажирськи",
+    "lat": 49.4989841816195,
+    "lon": 26.162513497542836,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "73108/9 Cegielski (P05)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Kraków Główny",
+    "lat": 50.383962505038276,
+    "lon": 19.288749017303978,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38134/5 Zamoyski (P34)",
+    "agency": "PKP Intercity",
+    "from": "Rzeszów Główny",
+    "to": "Szczecin Główny",
+    "lat": 50.92304028643048,
+    "lon": 22.27649703737287,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "146 Wigry (Px04)",
+    "agency": "PKP Intercity",
+    "from": "Zielona Góra Główna",
+    "to": "Vilnius",
+    "lat": 52.40180143731018,
+    "lon": 16.927459264588318,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "3508/9 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Gdynia Główna",
+    "lat": 51.594142689256294,
+    "lon": 20.669138631834375,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61114/5 Mamry (P06)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Białystok",
+    "lat": 53.72120127707563,
+    "lon": 20.092744414012138,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "230 Gedania (P07)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Berlin Hauptbahnhof",
+    "lat": 52.289233738359876,
+    "lon": 15.236597219420647,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83106/7 Zefir (P40)",
+    "agency": "PKP Intercity",
+    "from": "Ustka",
+    "to": "Przemyśl Główny",
+    "lat": 54.04743907611488,
+    "lon": 16.017581266351268,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "73150/1 Halny (P03)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Zakopane",
+    "lat": 49.732995063057096,
+    "lon": 19.558184381482395,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38108/9 Wyczółkowski (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Świnoujście",
+    "lat": 50.31946930404327,
+    "lon": 18.478922639461413,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "213 Comenius (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Praha hlavní nádraží",
+    "to": "Kraków Główny",
+    "lat": 50.03093300486699,
+    "lon": 19.260801771639272,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "18110/1 Parsęta (P12)",
+    "agency": "PKP Intercity",
+    "from": "Łódź Fabryczna",
+    "to": "Kołobrzeg",
+    "lat": 54.513873742276246,
+    "lon": 17.530529878195658,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58 Galicja (Px51)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Berlin Hauptbahnhof",
+    "lat": 50.00719487251066,
+    "lon": 20.19319764454791,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "103 Polonia (Px60)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Wien Westbahnhof",
+    "lat": 49.4849587909428,
+    "lon": 17.540829864437825,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38120/1 Barbakan (P31)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Szczecin Główny",
+    "lat": 52.40172678161566,
+    "lon": 16.911582943568224,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "263 Baltic Express (Px93)",
+    "agency": "PKP Intercity",
+    "from": "Praha hlavní nádraží",
+    "to": "Gdynia Główna",
+    "lat": 50.02614801739096,
+    "lon": 15.282215226493044,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61102/3 Fredro (P13)",
+    "agency": "PKP Intercity",
+    "from": "Jelenia Góra",
+    "to": "Warszawa Wschodnia",
+    "lat": 50.670246412227186,
+    "lon": 18.248935363989407,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "78115 Bamberka (P94)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Gorzów Wielkopolski",
+    "lat": 52.703163890559374,
+    "lon": 16.344930756502244,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58110/1 Bory Tucholskie (P24)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Kostrzyn",
+    "lat": 53.07250283385314,
+    "lon": 16.565106420105767,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "81106/7 Gryf (P81)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Suwałki",
+    "lat": 54.3937593337911,
+    "lon": 18.591025609052934,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "75104/5 Bachus (P07)",
+    "agency": "PKP Intercity",
+    "from": "Zielona Góra Główna",
+    "to": "Gdynia Główna",
+    "lat": 53.48997671112601,
+    "lon": 18.454634081997355,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83136/7 Noteć (P34)",
+    "agency": "PKP Intercity",
+    "from": "Piła Główna",
+    "to": "Rzeszów Główny",
+    "lat": 51.22177260849528,
+    "lon": 22.522744200240325,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38100/1 Gwarek (P40)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Ustka",
+    "lat": 53.578045717876904,
+    "lon": 16.742729010710445,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "68102/3 Swarożyc (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Świnoujście",
+    "lat": 53.908037020146025,
+    "lon": 14.517330442915933,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10126/7 Bocian (P45)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Białystok",
+    "lat": 53.07428902939079,
+    "lon": 23.115295807523232,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87118 Posnania (P94)",
+    "agency": "PKP Intercity",
+    "from": "Gorzów Wielkopolski",
+    "to": "Poznań Główny",
+    "lat": 52.78500608319839,
+    "lon": 15.419175074233488,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83130/1 Ślązak (P40)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Przemyśl Główny",
+    "lat": 50.020931437031834,
+    "lon": 20.083499664148405,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "13112/3 Banach (P54)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Przemyśl Główny",
+    "lat": 52.13334106768167,
+    "lon": 20.999514591646815,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15122/3 Mazury (P84)",
+    "agency": "PKP Intercity",
+    "from": "Łódź Fabryczna",
+    "to": "Giżycko",
+    "lat": 53.97648937592884,
+    "lon": 21.933468303062885,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5402/3 Ex04",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Bielsko-Biała Główna",
+    "lat": 52.73058640124481,
+    "lon": 20.519742098574405,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5302/3 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Kraków Główny",
+    "lat": 51.44444875928284,
+    "lon": 20.598137272324266,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "203 Danubius (P56)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Wien Westbahnhof",
+    "lat": 48.395906793508686,
+    "lon": 16.569151129631983,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "216 Olza (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Praha hlavní nádraží",
+    "lat": 49.731016313693125,
+    "lon": 17.084759764700944,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "73106/7 Kościuszko (P89)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Kraków Główny",
+    "lat": 51.15668939241897,
+    "lon": 18.15191189147234,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "64 Oberih (Ua02)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Харків-Пасажирський",
+    "lat": 49.80132257389123,
+    "lon": 23.157120848824682,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "303 Ossoliński (P56)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Wien Westbahnhof",
+    "lat": 48.395906793508686,
+    "lon": 16.569151129631983,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "17116/7 Ukiel (P06)",
+    "agency": "PKP Intercity",
+    "from": "Białystok",
+    "to": "Poznań Główny",
+    "lat": 53.977904151077624,
+    "lon": 20.814982451428605,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "25102/3 Rejewski (P32)",
+    "agency": "PKP Intercity",
+    "from": "Lublin Główny",
+    "to": "Bydgoszcz Główna",
+    "lat": 51.9795840371564,
+    "lon": 21.4945735266433,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53104/5 Małopolska (P12)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Kraków Główny",
+    "lat": 51.04938406653972,
+    "lon": 20.800230286408798,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "261 Baltic Express (Px93)",
+    "agency": "PKP Intercity",
+    "from": "Praha hlavní nádraží",
+    "to": "Gdynia Główna",
+    "lat": 51.48694241530227,
+    "lon": 16.79222255317015,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "82108/9 Kujawiak (P32)",
+    "agency": "PKP Intercity",
+    "from": "Bydgoszcz Główna",
+    "to": "Lublin Główny",
+    "lat": 52.233651778616604,
+    "lon": 21.014158804161198,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "134 Via Regia (Px52)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Leipzig Hauptbahnhof",
+    "lat": 50.29931924309843,
+    "lon": 19.00937623250142,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "28120/1 Koziołek (P05)",
+    "agency": "PKP Intercity",
+    "from": "Lublin Główny",
+    "to": "Szczecin Główny",
+    "lat": 51.61082421732698,
+    "lon": 18.656709418570703,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "48 Berlin-Warszawa-Express (Ex01)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Berlin Hauptbahnhof",
+    "lat": 52.3898760811074,
+    "lon": 16.83117368246749,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "28100/1 Gałczyński (P33)",
+    "agency": "PKP Intercity",
+    "from": "Lublin Główny",
+    "to": "Szczecin Główny",
+    "lat": 52.960808180212,
+    "lon": 15.769607590188885,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "18106/7 Gryf (P81)",
+    "agency": "PKP Intercity",
+    "from": "Suwałki",
+    "to": "Szczecin Główny",
+    "lat": 53.79869454737793,
+    "lon": 22.325234751300226,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "16126/7 Leśmian (P84)",
+    "agency": "PKP Intercity",
+    "from": "Białystok",
+    "to": "Wrocław Główny",
+    "lat": 52.48365680189574,
+    "lon": 21.564260660471046,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "45124/5 Skarbek (P16)",
+    "agency": "PKP Intercity",
+    "from": "Racibórz",
+    "to": "Olsztyn Główny",
+    "lat": 53.41256246488518,
+    "lon": 20.385053672112683,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83108/9 Wyczółkowski (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Świnoujście",
+    "to": "Przemyśl Główny",
+    "lat": 53.10309527347372,
+    "lon": 14.467572195989648,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "145 Wigry (Px04)",
+    "agency": "PKP Intercity",
+    "from": "Vilnius",
+    "to": "Zielona Góra Główna",
+    "lat": 53.190701856031495,
+    "lon": 23.183304572170282,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "135 Via Regia (Px52)",
+    "agency": "PKP Intercity",
+    "from": "Leipzig Hauptbahnhof",
+    "to": "Przemyśl Główny",
+    "lat": 51.3402127725891,
+    "lon": 13.33439543251105,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "18104/5 Rybak (P01)",
+    "agency": "PKP Intercity",
+    "from": "Białystok",
+    "to": "Szczecin Główny",
+    "lat": 54.104589564122655,
+    "lon": 19.265330356856303,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "35138/9 Bystrzyca (P34)",
+    "agency": "PKP Intercity",
+    "from": "Rzeszów Główny",
+    "to": "Bydgoszcz Główna",
+    "lat": 52.20699572061006,
+    "lon": 19.448374879889357,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "16118/9 Niegocin (P06)",
+    "agency": "PKP Intercity",
+    "from": "Białystok",
+    "to": "Wrocław Główny",
+    "lat": 52.38907706086864,
+    "lon": 16.90010274998932,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43 Berlin-Warszawa-Express (Ex01)",
+    "agency": "PKP Intercity",
+    "from": "Berlin-Charlottenburg",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.229459162119646,
+    "lon": 18.72707058800778,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5400/1 Ex04",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Bielsko-Biała Główna",
+    "lat": 49.94811516576638,
+    "lon": 18.977433027029043,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59 Galicja (Px51)",
+    "agency": "PKP Intercity",
+    "from": "Berlin Hauptbahnhof",
+    "to": "Przemyśl Główny",
+    "lat": 51.47159081681085,
+    "lon": 16.162226088752895,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "31104/5 Wit Stwosz (P30)",
+    "agency": "PKP Intercity",
+    "from": "Zakopane",
+    "to": "Białystok",
+    "lat": 49.564991438172385,
+    "lon": 19.940582997076376,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "13110/1 Witos (P54)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Przemyśl Główny",
+    "lat": 50.00442890461467,
+    "lon": 22.690676590111384,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53108/9 Witkacy (P91)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Zakopane",
+    "lat": 52.92478383205348,
+    "lon": 18.66453015779087,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "766 Wisłok (P34)",
+    "agency": "PKP Intercity",
+    "from": "Lublin Główny",
+    "to": "Рава-Руська",
+    "lat": 50.35031410573932,
+    "lon": 23.51144685012808,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30100/1 Malinowski (P30)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Krynica-Zdrój",
+    "lat": 49.393105430723395,
+    "lon": 20.766705386651985,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "3510/1 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Rzeszów Główny",
+    "to": "Gdynia Główna",
+    "lat": 52.357902201086276,
+    "lon": 20.933673561061283,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "73116/7 Fałat (P10)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Przemyśl Główny",
+    "lat": 50.40295395323173,
+    "lon": 18.50214277435569,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1802/3 Bolesław Prus (Ex11)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Szczecin Główny",
+    "lat": 52.33444795638462,
+    "lon": 18.414444761996737,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "306 Porta Moravica (P56)",
+    "agency": "PKP Intercity",
+    "from": "Graz Hauptbahnhof",
+    "to": "Wrocław Główny",
+    "lat": 49.89869596855642,
+    "lon": 18.355682064710805,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53110/1 Kazimierz (P31)",
+    "agency": "PKP Intercity",
+    "from": "Bydgoszcz Główna",
+    "to": "Zakopane",
+    "lat": 49.96159129814482,
+    "lon": 19.807422138387825,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "113 Silesia (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Praha hlavní nádraží",
+    "to": "Warszawa Wschodnia",
+    "lat": 50.17242077969022,
+    "lon": 18.780076416299153,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30113 Bieszczady (P22)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Krosno",
+    "lat": 49.945169449867876,
+    "lon": 21.018086117261745,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "35126/7 Sienkiewicz (P42)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Olsztyn Główny",
+    "lat": 50.82324474034438,
+    "lon": 20.541910651201714,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83114/5 Matejko (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Przemyśl Główny",
+    "lat": 50.822259829730626,
+    "lon": 17.59894308764448,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "63100/1 Wyspiański (P10)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Przemyśl Główny",
+    "lat": 49.95911185878807,
+    "lon": 22.787258759103032,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38102/3 Chełmoński (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Świnoujście",
+    "lat": 52.474315782360364,
+    "lon": 14.728555087541606,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53128/9 Kolberg (P42)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Kraków Główny",
+    "lat": 52.484420293808164,
+    "lon": 20.706694561452498,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "28102/3 Górski (P33)",
+    "agency": "PKP Intercity",
+    "from": "Chełm",
+    "to": "Szczecin Główny",
+    "lat": 52.22247687151053,
+    "lon": 20.97347253128897,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "206 Porta Moravica (P56)",
+    "agency": "PKP Intercity",
+    "from": "Graz Hauptbahnhof",
+    "to": "Kraków Główny",
+    "lat": 49.891783432668106,
+    "lon": 18.342606977610036,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "37102/3 Spodek (P29)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Poznań Główny",
+    "lat": 51.953371465569475,
+    "lon": 17.542122894938515,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "32104/5 Jadwiga (P19)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Lublin Główny",
+    "lat": 51.21181216069127,
+    "lon": 20.969302127510797,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61104/5 Łużyce (P83)",
+    "agency": "PKP Intercity",
+    "from": "Zgorzelec",
+    "to": "Warszawa Wschodnia",
+    "lat": 51.78224681090117,
+    "lon": 19.87599185913436,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51116/7 Generał Kruszewski (P92)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Łódź Fabryczna",
+    "lat": 52.09842017574265,
+    "lon": 20.590048206853318,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "3552/3 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Zakopane",
+    "to": "Gdynia Główna",
+    "lat": 50.62090202489102,
+    "lon": 20.20894882350116,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "82102/3 Górski (P33)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Chełm",
+    "lat": 53.39871166704141,
+    "lon": 14.636463564738778,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "205 Prater (P56)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Wien Westbahnhof",
+    "lat": 49.90004149923922,
+    "lon": 18.8768492202373,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "53132/3 Orłowicz (P42)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Kraków Główny",
+    "lat": 50.837193736483805,
+    "lon": 20.562696732248792,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "73118/9 Mehoffer (Px51)",
+    "agency": "PKP Intercity",
+    "from": "Zielona Góra Główna",
+    "to": "Przemyśl Główny",
+    "lat": 50.15626694856067,
+    "lon": 19.516302861314745,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "57108/9 Dionizos (P07)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Zielona Góra Główna",
+    "lat": 54.26680964980892,
+    "lon": 18.694476228890785,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "12114/5 Czechowicz (P46)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Lublin Główny",
+    "lat": 51.934715763709605,
+    "lon": 22.406814825640208,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61126/7 Leśmian (P84)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Białystok",
+    "lat": 51.13406303837353,
+    "lon": 17.063121417846293,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "115 Cracovia (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Praha hlavní nádraží",
+    "to": "Przemyśl Główny",
+    "lat": 49.95067626661045,
+    "lon": 16.17200880244041,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11106 Radziwiłł (P15)",
+    "agency": "PKP Intercity",
+    "from": "Terespol",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.071771872549576,
+    "lon": 22.32054336048228,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "70108/9 Palmiarnia (P07)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Zielona Góra Główna",
+    "lat": 52.25349334941333,
+    "lon": 15.867441873657667,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "75122/3 Gopło (P86)",
+    "agency": "PKP Intercity",
+    "from": "Poznań Główny",
+    "to": "Olsztyn Główny",
+    "lat": 52.730765539288754,
+    "lon": 18.092987636606733,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "54102/3 Portowiec (P11)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Bielsko-Biała Główna",
+    "lat": 54.003736577570976,
+    "lon": 18.744646952308837,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "130 Batory (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Budapest-Nyugati",
+    "to": "Warszawa Wschodnia",
+    "lat": 48.52272222246147,
+    "lon": 17.063886303617103,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "161 Glacensis (Px93)",
+    "agency": "PKP Intercity",
+    "from": "Praha hlavní nádraží",
+    "to": "Wrocław Główny",
+    "lat": 50.358389579319244,
+    "lon": 16.656591611324835,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83128/9 Lubomirski (P12)",
+    "agency": "PKP Intercity",
+    "from": "Kołobrzeg",
+    "to": "Kraków Główny",
+    "lat": 53.27238495324865,
+    "lon": 20.109413397923095,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1602/3 Piast (Ex02)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Wrocław Główny",
+    "lat": 51.69531902234846,
+    "lon": 20.279567890047375,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "4504/5 Ex04",
+    "agency": "PKP Intercity",
+    "from": "Bielsko-Biała Główna",
+    "to": "Gdynia Główna",
+    "lat": 52.201543288556145,
+    "lon": 20.948704635099993,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83112/3 Szkuner (P40)",
+    "agency": "PKP Intercity",
+    "from": "Ustka",
+    "to": "Przemyśl Główny",
+    "lat": 51.44481258329561,
+    "lon": 16.902762652277698,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "106 Sobieski (Px60)",
+    "agency": "PKP Intercity",
+    "from": "Wien Westbahnhof",
+    "to": "Warszawa Wschodnia",
+    "lat": 50.308413551494056,
+    "lon": 19.160159975276432,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "131 Batory (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Budapest-Nyugati",
+    "lat": 50.258968860566746,
+    "lon": 19.024357778489346,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "116 Silesia (Px61)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Praha hlavní nádraží",
+    "lat": 49.731016313693125,
+    "lon": 17.084759764700944,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1350/1 Tatry (Ex03)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Zakopane",
+    "lat": 49.56036268125082,
+    "lon": 20.005657693824165,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58102/3 Żuławy (P01)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Szczecin Główny",
+    "lat": 53.53526741184574,
+    "lon": 15.482986655942666,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "246 Berlin-Warszawa-Express (Ex01)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Berlin Hauptbahnhof",
+    "lat": 52.43416093177745,
+    "lon": 13.922248091386503,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "81104/5 Rybak (P01)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Białystok",
+    "lat": 53.372984954645595,
+    "lon": 15.109652617021352,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "23108/9 Smok Wawelski",
+    "agency": "PKP Intercity",
+    "from": "Lublin Główny",
+    "to": "Kraków Główny",
+    "lat": 50.2280723834771,
+    "lon": 22.383142145470185,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "83122/3 Sukiennice (P31)",
+    "agency": "PKP Intercity",
+    "from": "Szczecin Główny",
+    "to": "Kraków Główny",
+    "lat": 52.90656706399775,
+    "lon": 15.931064071745908,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51104/5 Biebrza (P01)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Białystok",
+    "lat": 53.41718293636592,
+    "lon": 22.776010337675075,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "36106/7 Szczeliniec (P80)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Jelenia Góra",
+    "lat": 50.438059681711,
+    "lon": 16.658324322992843,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15114/5 Żeglarz (P92)",
+    "agency": "PKP Intercity",
+    "from": "Łódź Fabryczna",
+    "to": "Gdynia Główna",
+    "lat": 51.76422393103619,
+    "lon": 19.531442371638427,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "45110/1 Heweliusz (P03)",
+    "agency": "PKP Intercity",
+    "from": "Bielsko-Biała Główna",
+    "to": "Gdynia Główna",
+    "lat": 52.79015358229772,
+    "lon": 18.212788570483333,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38110/1 Kossak (P10)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Kołobrzeg",
+    "lat": 50.23926084872259,
+    "lon": 19.163492724906366,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "3514/5 Ex03",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Gdynia Główna",
+    "lat": 54.07644668332354,
+    "lon": 18.87638824522854,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "23112/3 Hetman (P20)",
+    "agency": "PKP Intercity",
+    "from": "Hrubieszów Miasto",
+    "to": "Kraków Główny",
+    "lat": 50.03204148795212,
+    "lon": 20.058469238588003,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "45122/3 Flisak (P47)",
+    "agency": "PKP Intercity",
+    "from": "Katowice",
+    "to": "Gdynia Główna",
+    "lat": 51.63111535595285,
+    "lon": 19.21420823426946,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "141 Hańcza (P30)",
+    "agency": "PKP Intercity",
+    "from": "Vilnius",
+    "to": "Kraków Główny",
+    "lat": 54.67276907257236,
+    "lon": 25.265913570726266,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "16100/1 Orzeszkowa (P13)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Szklarska Poręba Górna",
+    "lat": 50.82184442330572,
+    "lon": 19.136693253029378,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "264 Baltic Express (Px93)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Praha hlavní nádraží",
+    "lat": 49.975099055899356,
+    "lon": 16.339460689517004,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "14161 Beskidy (P30)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Główna",
+    "to": "Wisła Uzdrowisko",
+    "lat": 50.52706045629429,
+    "lon": 19.988489051609605,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38112/3 Szkuner (P40)",
+    "agency": "PKP Intercity",
+    "from": "Przemyśl Główny",
+    "to": "Ustka",
+    "lat": 50.06968872486577,
+    "lon": 21.517093100413415,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "17102/3 Podlasiak (Px04)",
+    "agency": "PKP Intercity",
+    "from": "Suwałki",
+    "to": "Zielona Góra Główna",
+    "lat": 52.299402805642934,
+    "lon": 17.76342767238845,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5350/1 Kaszub (Ex03)",
+    "agency": "PKP Intercity",
+    "from": "Gdynia Główna",
+    "to": "Zakopane",
+    "lat": 50.50407814356097,
+    "lon": 20.153639969391598,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1532/3 Moniuszko (Px36)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Bydgoszcz Główna",
+    "lat": 52.25393039487246,
+    "lon": 20.818304301921884,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "18114/5 Pobrzeże (P12)",
+    "agency": "PKP Intercity",
+    "from": "Łódź Fabryczna",
+    "to": "Kołobrzeg",
+    "lat": 52.61445709189866,
+    "lon": 20.669122306718485,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "204 Prater (P56)",
+    "agency": "PKP Intercity",
+    "from": "Wien Westbahnhof",
+    "to": "Kraków Główny",
+    "lat": 48.19107397636392,
+    "lon": 16.336545846149008,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10111 Podlasie (P15)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Terespol",
+    "lat": 52.21842917235408,
+    "lon": 21.26993413897806,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "38122/3 Sukiennice (P31)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Szczecin Główny",
+    "lat": 51.5017961287779,
+    "lon": 20.0814122573953,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "16150/1 Śnieżka (P13)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Wschodnia",
+    "to": "Szklarska Poręba Górna",
+    "lat": 50.882956056481994,
+    "lon": 15.713775643024869,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "80 Ua01",
+    "agency": "PKP Intercity",
+    "from": "Chełm",
+    "to": "Дніпро-Головний",
+    "lat": 51.165849724413405,
+    "lon": 23.8678555926765,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "71106/7 Lubuszanin (Px04)",
+    "agency": "PKP Intercity",
+    "from": "Zielona Góra Główna",
+    "to": "Białystok",
+    "lat": 52.7386086552369,
+    "lon": 22.208072496664858,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "63108/9 Siemiradzki (Px55)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Przemyśl Główny",
+    "lat": 50.04969517557029,
+    "lon": 22.043958024631955,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "35124/5 Żeromski (P42)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Olsztyn Główny",
+    "lat": 52.17991462905108,
+    "lon": 20.9873375413575,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "45112/3 Artus (P03)",
+    "agency": "PKP Intercity",
+    "from": "Bielsko-Biała Główna",
+    "to": "Gdynia Główna",
+    "lat": 50.358172233381204,
+    "lon": 18.191264424779252,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15112/3 Słowiniec (P92)",
+    "agency": "PKP Intercity",
+    "from": "Łódź Fabryczna",
+    "to": "Gdynia Główna",
+    "lat": 54.00815327087368,
+    "lon": 19.059493700111883,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "61128/9 Mickiewicz (P44)",
+    "agency": "PKP Intercity",
+    "from": "Wrocław Główny",
+    "to": "Białystok",
+    "lat": 51.606076967480746,
+    "lon": 18.857474801918748,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "142 Hańcza (P30)",
+    "agency": "PKP Intercity",
+    "from": "Kraków Główny",
+    "to": "Vilnius",
+    "lat": 53.56028266007601,
+    "lon": 23.416087299815764,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "56120/1 Słowacki (P84)",
+    "agency": "PKP Intercity",
+    "from": "Olsztyn Główny",
+    "to": "Wrocław Główny",
+    "lat": 51.7607469443605,
+    "lon": 19.577409539134255,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66655",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Kamieniec Ząbkowicki",
+    "lat": 50.698305569725704,
+    "lon": 17.029985268852993,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69127 Nysa",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Zgorzelec",
+    "lat": 51.25882702185162,
+    "lon": 15.37035002228171,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76710/1 Karp",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Krotoszyn",
+    "to": "Wrocław Główny",
+    "lat": 51.63876757571167,
+    "lon": 17.359274543327594,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "67411",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Zielona Góra Główna",
+    "lat": 51.68965061695679,
+    "lon": 15.929314996904198,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66130/1 Charlotta",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Głuszyca",
+    "to": "Wrocław Główny",
+    "lat": 50.82674473974281,
+    "lon": 16.479042452674857,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69812/3",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Legnica",
+    "to": "Dzierżoniów Śląski",
+    "lat": 51.00151587370287,
+    "lon": 16.33223392773593,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66758/9",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Jelenia Góra",
+    "to": "Karpacz",
+    "lat": 50.86492050786672,
+    "lon": 15.798502420206056,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69851",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Dzierżoniów Śląski",
+    "to": "Legnica",
+    "lat": 51.109081816724974,
+    "lon": 16.159486776231486,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69218",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Szklarska Poręba Górna",
+    "to": "Wrocław Główny",
+    "lat": 50.884121055733765,
+    "lon": 15.84149264884581,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69263",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Szklarska Poręba Górna",
+    "lat": 50.74706021299435,
+    "lon": 16.23124968641789,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69566/7",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Lubań Śląski",
+    "lat": 51.27910559322105,
+    "lon": 15.26513248392805,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5619",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Cottbus Hauptbahnhof",
+    "to": "Legnica",
+    "lat": 51.705863734894635,
+    "lon": 14.74750997307762,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69912/3",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Trzebnica",
+    "to": "Bielawa Góry Sowie",
+    "lat": 50.711868543491754,
+    "lon": 16.6328073071625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5618",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Legnica",
+    "to": "Cottbus Hauptbahnhof",
+    "lat": 51.55502467821152,
+    "lon": 15.434037611829297,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60250 Borsuk",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Świdnica Miasto",
+    "to": "Wrocław Główny",
+    "lat": 50.973693545868656,
+    "lon": 16.925319687567125,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76706/7 Karaś",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Krotoszyn",
+    "to": "Wrocław Główny",
+    "lat": 51.120689609156244,
+    "lon": 17.014649828022304,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "25406",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Královec",
+    "to": "Sędzisław",
+    "lat": 50.76075521722042,
+    "lon": 16.003373172490175,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60209",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Świdnica Miasto",
+    "lat": 50.97021346259864,
+    "lon": 16.91459027513052,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5675",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Dresden Hauptbahnhof",
+    "to": "Zgorzelec",
+    "lat": 51.10742355382382,
+    "lon": 14.723832631927245,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66511",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Głogów",
+    "lat": 51.361783590412294,
+    "lon": 16.182884758310593,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60728/9",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Namysłów",
+    "lat": 51.12411336571985,
+    "lon": 17.560324939246016,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76052 Strzyżyk",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Leszno",
+    "to": "Wrocław Główny",
+    "lat": 51.26937580653718,
+    "lon": 16.922294997970813,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76502 Bornit",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Zielona Góra Główna",
+    "to": "Wrocław Główny",
+    "lat": 51.241622028187834,
+    "lon": 16.166658253519888,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69216",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Szklarska Poręba Górna",
+    "to": "Wrocław Główny",
+    "lat": 51.09744444014588,
+    "lon": 17.014721328022542,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "67756/7 Szczupak",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Jelcz-Laskowice",
+    "to": "Krotoszyn",
+    "lat": 51.184824004033686,
+    "lon": 17.223368138365,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66417",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Rawicz",
+    "lat": 51.20501022666213,
+    "lon": 16.963762087289865,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60704/5",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Namysłów",
+    "to": "Wrocław Główny",
+    "lat": 51.18197732594994,
+    "lon": 17.2453857121017,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69520/1",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Lubań Śląski",
+    "to": "Wrocław Główny",
+    "lat": 51.26177145422609,
+    "lon": 15.246835366937153,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66470",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Rawicz",
+    "to": "Wrocław Główny",
+    "lat": 51.54091585287651,
+    "lon": 16.874318256644344,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "67076/7 Książ",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Szklarska Poręba Górna",
+    "to": "Leszno",
+    "lat": 50.861508245131915,
+    "lon": 16.33530889680612,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69724",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Biskupice Oławskie",
+    "lat": 51.0387897397887,
+    "lon": 17.21596384419683,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "67413",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Zielona Góra Główna",
+    "lat": 51.40661714068157,
+    "lon": 16.448013366498397,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69144 Skora",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Zgorzelec",
+    "to": "Wrocław Główny",
+    "lat": 51.16978360090097,
+    "lon": 16.704759014157325,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66221",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Kamieniec Ząbkowicki",
+    "to": "Ząbkowice Śląskie",
+    "lat": 50.55330647876208,
+    "lon": 16.87479373749545,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69265",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Szklarska Poręba Górna",
+    "lat": 51.01732269566003,
+    "lon": 16.713239830787817,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69568/9 Kwisa",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Lubań Śląski",
+    "lat": 51.0999251755146,
+    "lon": 17.027901778794337,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "66104 Błędne Skały",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Kudowa-Zdrój",
+    "to": "Wrocław Główny",
+    "lat": 50.604240650661616,
+    "lon": 17.026004052139793,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76408",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Zielona Góra Główna",
+    "to": "Wrocław Główny",
+    "lat": 51.69726296831611,
+    "lon": 15.899587643966605,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69855",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Kamieniec Ząbkowicki",
+    "to": "Dzierżoniów Śląski",
+    "lat": 50.683904992923964,
+    "lon": 16.757698166544824,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "2657",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Szklarska Poręba Górna",
+    "to": "Liberec",
+    "lat": 50.734685703246164,
+    "lon": 15.250149668980502,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "2658",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Liberec",
+    "to": "Szklarska Poręba Górna",
+    "lat": 50.758924477344586,
+    "lon": 15.313663218077417,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "6283",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Lichkov",
+    "lat": 50.48489098621628,
+    "lon": 16.68777138472486,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "67856/7",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Wrocław Główny",
+    "to": "Ostrów Wielkopolski",
+    "lat": 51.39274784980887,
+    "lon": 17.608341366048872,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "69360/1",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Jelcz-Laskowice",
+    "to": "Wrocław Główny",
+    "lat": 51.068451859315,
+    "lon": 17.28124518553,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76804/5",
+    "agency": "Koleje Dolnośląskie",
+    "from": "Ostrów Wielkopolski",
+    "to": "Wrocław Główny",
+    "lat": 51.26714572877381,
+    "lon": 17.364309153995183,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43770/1",
+    "agency": "Koleje Małopolskie",
+    "from": "Czechowice-Dziedzice",
+    "to": "Tarnów",
+    "lat": 50.13214313592727,
+    "lon": 19.569532771458377,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "33224/5",
+    "agency": "Koleje Małopolskie",
+    "from": "Kraków Lotnisko",
+    "to": "Wieliczka Rynek-Kopalnia",
+    "lat": 50.0721523414336,
+    "lon": 19.93966852353606,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "33857",
+    "agency": "Koleje Małopolskie",
+    "from": "Miechów",
+    "to": "Oświęcim",
+    "lat": 50.02234053431483,
+    "lon": 19.933828712811756,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "23855",
+    "agency": "Koleje Małopolskie",
+    "from": "Sędziszów",
+    "to": "Oświęcim",
+    "lat": 50.006021594708656,
+    "lon": 19.40251308067523,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "39564",
+    "agency": "Koleje Małopolskie",
+    "from": "Oświęcim",
+    "to": "Kraków Główny",
+    "lat": 49.98382966884762,
+    "lon": 19.861341591111785,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30768/9",
+    "agency": "Koleje Małopolskie",
+    "from": "Oświęcim",
+    "to": "Tarnów",
+    "lat": 50.07548878096259,
+    "lon": 19.932000167007267,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "33328/9",
+    "agency": "Koleje Małopolskie",
+    "from": "Wieliczka Rynek-Kopalnia",
+    "to": "Kraków Lotnisko",
+    "lat": 50.0683670379228,
+    "lon": 19.947806423829874,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34716/7",
+    "agency": "Koleje Małopolskie",
+    "from": "Kraków Główny",
+    "to": "Czechowice-Dziedzice",
+    "lat": 50.12971354173671,
+    "lon": 19.658922458619262,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34056/7",
+    "agency": "Koleje Małopolskie",
+    "from": "Kraków Główny",
+    "to": "Katowice",
+    "lat": 50.08836356795672,
+    "lon": 19.877785578769092,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43766/7",
+    "agency": "Koleje Małopolskie",
+    "from": "Czechowice-Dziedzice",
+    "to": "Tarnów",
+    "lat": 49.9870009881997,
+    "lon": 20.5618221692609,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34718/9",
+    "agency": "Koleje Małopolskie",
+    "from": "Kraków Główny",
+    "to": "Czechowice-Dziedzice",
+    "lat": 50.07779628786408,
+    "lon": 19.92669667342988,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "39148 Krokus",
+    "agency": "Koleje Małopolskie",
+    "from": "Zakopane",
+    "to": "Kraków Główny",
+    "lat": 49.37515930219432,
+    "lon": 20.0109398062482,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34470/1",
+    "agency": "Koleje Małopolskie",
+    "from": "Tarnów",
+    "to": "Czechowice-Dziedzice",
+    "lat": 50.00582091499718,
+    "lon": 20.80980442396652,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15401",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia (Peron 9)",
+    "to": "Mława",
+    "lat": 52.802976634938474,
+    "lon": 20.666548249062416,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51606",
+    "agency": "Koleje Mazowieckie",
+    "from": "Ciechanów",
+    "to": "Warszawa Zachodnia (Peron 9)",
+    "lat": 52.69806085061971,
+    "lon": 20.75127491652667,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "21626/7",
+    "agency": "Koleje Mazowieckie",
+    "from": "Radom Główny",
+    "to": "Warszawa Gdańska",
+    "lat": 52.024568241067044,
+    "lon": 21.043059858513978,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "98526/7",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Lotnisko Chopina",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.203637589481666,
+    "lon": 20.946890463785902,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95854",
+    "agency": "Koleje Mazowieckie",
+    "from": "Sierpc",
+    "to": "Nasielsk",
+    "lat": 52.576631569144155,
+    "lon": 20.68334012984122,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "21628/9",
+    "agency": "Koleje Mazowieckie",
+    "from": "Radom Główny",
+    "to": "Warszawa Gdańska",
+    "lat": 51.52801608568893,
+    "lon": 21.1779527748664,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "91966/7",
+    "agency": "Koleje Mazowieckie",
+    "from": "Skierniewice",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.046366455985726,
+    "lon": 20.430463564508575,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19553",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia",
+    "to": "Pilawa",
+    "lat": 52.066317799412,
+    "lon": 21.382516961784237,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19861",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia",
+    "to": "Siedlce",
+    "lat": 52.16354727563566,
+    "lon": 21.601320510434643,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "21722",
+    "agency": "Koleje Mazowieckie",
+    "from": "Dęblin",
+    "to": "Warszawa Zachodnia",
+    "lat": 51.79251602398891,
+    "lon": 21.61286178151081,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "91552",
+    "agency": "Koleje Mazowieckie",
+    "from": "Pilawa",
+    "to": "Warszawa Zachodnia",
+    "lat": 52.15690746598562,
+    "lon": 21.215822162455122,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10719",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wileńska",
+    "to": "Tłuszcz",
+    "lat": 52.33064377786106,
+    "lon": 21.2010945517748,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11946",
+    "agency": "Koleje Mazowieckie",
+    "from": "Małkinia",
+    "to": "Warszawa Wileńska",
+    "lat": 52.687988880925765,
+    "lon": 22.020751960070033,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11145",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Tłuszcz",
+    "lat": 52.288333862186334,
+    "lon": 21.15774717047661,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "29461",
+    "agency": "Koleje Mazowieckie",
+    "from": "Radom Główny",
+    "to": "Skarżysko-Kamienna",
+    "lat": 51.1343333162723,
+    "lon": 20.890623412040853,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "29410",
+    "agency": "Koleje Mazowieckie",
+    "from": "Skarżysko-Kamienna",
+    "to": "Radom Główny",
+    "lat": 51.227733083126665,
+    "lon": 20.94304970850338,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99808/9",
+    "agency": "Koleje Mazowieckie",
+    "from": "Modlin",
+    "to": "Góra Kalwaria",
+    "lat": 52.19423952122942,
+    "lon": 20.97664383682275,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "12624/5",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Gdańska",
+    "to": "Radom Główny",
+    "lat": 52.2450399599341,
+    "lon": 20.958837419075625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51428",
+    "agency": "Koleje Mazowieckie",
+    "from": "Działdowo",
+    "to": "Warszawa Zachodnia (Peron 9)",
+    "lat": 52.26334823533945,
+    "lon": 21.016597299424998,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "91450/1",
+    "agency": "Koleje Mazowieckie",
+    "from": "Sochaczew",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.18612358884656,
+    "lon": 20.584522667699332,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19408/9",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Łowicz Główny",
+    "lat": 52.22450828805175,
+    "lon": 20.985154289225626,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "91864/5",
+    "agency": "Koleje Mazowieckie",
+    "from": "Siedlce",
+    "to": "Warszawa Zachodnia",
+    "lat": 52.19768584805825,
+    "lon": 21.427292922901916,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15427",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia (Peron 9)",
+    "to": "Działdowo",
+    "lat": 52.32473447756051,
+    "lon": 20.99209666297218,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "91472/3",
+    "agency": "Koleje Mazowieckie",
+    "from": "Błonie",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.20771002924036,
+    "lon": 20.870801024585074,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "12622/3",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Gdańska",
+    "to": "Radom Główny",
+    "lat": 51.82200104121672,
+    "lon": 21.135906457126666,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10679",
+    "agency": "Koleje Mazowieckie",
+    "from": "Siedlce",
+    "to": "Łuków",
+    "lat": 52.14919959203792,
+    "lon": 22.290545943998126,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11906",
+    "agency": "Koleje Mazowieckie",
+    "from": "Łochów",
+    "to": "Warszawa Wileńska",
+    "lat": 52.347388871983334,
+    "lon": 21.239436863400833,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "12719",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia",
+    "to": "Dęblin",
+    "lat": 51.5789395094651,
+    "lon": 21.833468075776665,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10935",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wileńska",
+    "to": "Małkinia",
+    "lat": 52.46644252866858,
+    "lon": 21.52194343211825,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "12721",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia",
+    "to": "Dęblin",
+    "lat": 52.243038376544035,
+    "lon": 21.041546817954742,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15233",
+    "agency": "Koleje Mazowieckie",
+    "from": "Ostrołęka",
+    "to": "Szczytno",
+    "lat": 53.478759171160966,
+    "lon": 20.972490164475605,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99510/1",
+    "agency": "Koleje Mazowieckie",
+    "from": "Góra Kalwaria",
+    "to": "Modlin",
+    "lat": 52.22469717323942,
+    "lon": 20.960063239243116,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10989",
+    "agency": "Koleje Mazowieckie",
+    "from": "Małkinia",
+    "to": "Czyżew",
+    "lat": 52.772872768482166,
+    "lon": 22.263451942878973,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "91312/3",
+    "agency": "Koleje Mazowieckie",
+    "from": "Grodzisk Mazowiecki",
+    "to": "Warszawa Wschodnia",
+    "lat": 52.164491960754376,
+    "lon": 20.78762406166662,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51350",
+    "agency": "Koleje Mazowieckie",
+    "from": "Sierpc",
+    "to": "Płock",
+    "lat": 52.6096792712027,
+    "lon": 19.72792078689589,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19966/7",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Skierniewice",
+    "lat": 52.002852854837286,
+    "lon": 20.298167227430522,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19968/9",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Skierniewice",
+    "lat": 52.22957831390514,
+    "lon": 21.008172649528333,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97530/1",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Warszawa Lotnisko Chopina",
+    "lat": 52.23748489311783,
+    "lon": 21.021333124835348,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51430",
+    "agency": "Koleje Mazowieckie",
+    "from": "Działdowo",
+    "to": "Warszawa Zachodnia (Peron 9)",
+    "lat": 53.190921811650504,
+    "lon": 20.251883311523695,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19476/7",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Błonie",
+    "lat": 52.18666579355077,
+    "lon": 20.6098246072559,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40668",
+    "agency": "Koleje Śląskie",
+    "from": "Gliwice",
+    "to": "Częstochowa",
+    "lat": 50.401772907921,
+    "lon": 19.331101366543532,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40613",
+    "agency": "Koleje Śląskie",
+    "from": "Częstochowa",
+    "to": "Gliwice",
+    "lat": 50.290648363365,
+    "lon": 18.913859558488713,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "44464/5",
+    "agency": "Koleje Śląskie",
+    "from": "Racibórz",
+    "to": "Bielsko-Biała Główna",
+    "lat": 50.074402685848035,
+    "lon": 18.677763993638738,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94715",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Zwardoń",
+    "lat": 49.86052168633785,
+    "lon": 19.03608214466625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94713",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Zwardoń",
+    "lat": 49.60136508111286,
+    "lon": 19.11716337680205,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94766",
+    "agency": "Koleje Śląskie",
+    "from": "Zwardoń",
+    "to": "Katowice",
+    "lat": 49.60213800641184,
+    "lon": 19.117663900366765,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "44516/7",
+    "agency": "Koleje Śląskie",
+    "from": "Gliwice",
+    "to": "Wodzisław Śląski",
+    "lat": 50.29117179541364,
+    "lon": 18.68811473101364,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94611",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Wisła Głębce",
+    "lat": 49.64578097582183,
+    "lon": 18.866022386837003,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "4414 ZSSK",
+    "agency": "Koleje Śląskie",
+    "from": "Skalité",
+    "to": "Zwardoń",
+    "lat": 49.49604993685154,
+    "lon": 18.91786150442021,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43133 Bolesław Chrobry",
+    "agency": "Koleje Śląskie",
+    "from": "Częstochowa",
+    "to": "Kraków Główny",
+    "lat": 50.07958431400811,
+    "lon": 19.922587136351183,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40915",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Gliwice",
+    "lat": 50.30452326350555,
+    "lon": 18.766596340234656,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94864",
+    "agency": "Koleje Śląskie",
+    "from": "Żywiec",
+    "to": "Katowice",
+    "lat": 49.957276380162114,
+    "lon": 18.96106918813678,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40812/3",
+    "agency": "Koleje Śląskie",
+    "from": "Wisła Głębce",
+    "to": "Cieszyn",
+    "lat": 49.672075307990205,
+    "lon": 18.845772124129418,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "2954",
+    "agency": "Koleje Śląskie",
+    "from": "Bohumín",
+    "to": "Katowice",
+    "lat": 50.09255775539333,
+    "lon": 18.552355303091815,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94614/5",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Wisła Głębce",
+    "lat": 50.05797056725089,
+    "lon": 19.19518562087774,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94717",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Zwardoń",
+    "lat": 50.11812607689166,
+    "lon": 18.95653949470286,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43306/7",
+    "agency": "Koleje Śląskie",
+    "from": "Racibórz",
+    "to": "Kraków Płaszów",
+    "lat": 50.25735487248342,
+    "lon": 19.017090595851048,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40306/7",
+    "agency": "Koleje Śląskie",
+    "from": "Chorzów Batory",
+    "to": "Częstochowa",
+    "lat": 50.48106846497787,
+    "lon": 19.273115612271468,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40958",
+    "agency": "Koleje Śląskie",
+    "from": "Gliwice",
+    "to": "Dąbrowa Górnicza Ząbkowice",
+    "lat": 50.304642588895,
+    "lon": 18.769711166439095,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94660/1",
+    "agency": "Koleje Śląskie",
+    "from": "Wisła Głębce",
+    "to": "Katowice",
+    "lat": 49.887303877967916,
+    "lon": 18.820558977984167,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40670",
+    "agency": "Koleje Śląskie",
+    "from": "Gliwice",
+    "to": "Częstochowa",
+    "lat": 50.25863165123008,
+    "lon": 19.08667195117392,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34306/7",
+    "agency": "Koleje Śląskie",
+    "from": "Kraków Płaszów",
+    "to": "Katowice",
+    "lat": 50.25880170529457,
+    "lon": 19.090590387175894,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94317",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Racibórz",
+    "lat": 50.231191626159,
+    "lon": 18.98459237734735,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "2957",
+    "agency": "Koleje Śląskie",
+    "from": "Katowice",
+    "to": "Bohumín",
+    "lat": 50.00099714654871,
+    "lon": 18.46725357551596,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40615",
+    "agency": "Koleje Śląskie",
+    "from": "Częstochowa",
+    "to": "Gliwice",
+    "lat": 50.3511897661991,
+    "lon": 19.238450596125094,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40415",
+    "agency": "Koleje Śląskie",
+    "from": "Chorzów Batory",
+    "to": "Lubliniec",
+    "lat": 50.400849110922735,
+    "lon": 18.9057673327054,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40258",
+    "agency": "Koleje Śląskie",
+    "from": "Kłobuck",
+    "to": "Chorzów Batory",
+    "lat": 50.673529232730004,
+    "lon": 18.89665974355841,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "94150/1 Soszów",
+    "agency": "Koleje Śląskie",
+    "from": "Wisła Głębce",
+    "to": "Racibórz",
+    "lat": 49.89229123447838,
+    "lon": 18.81073384224584,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "44958",
+    "agency": "Koleje Śląskie",
+    "from": "Chałupki",
+    "to": "Racibórz",
+    "lat": 50.01188948599248,
+    "lon": 18.25402709949262,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40462",
+    "agency": "Koleje Śląskie",
+    "from": "Lubliniec",
+    "to": "Chorzów Batory",
+    "lat": 50.38960792127993,
+    "lon": 18.891456957888668,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79816/7",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Wągrowiec",
+    "lat": 52.64698833832462,
+    "lon": 17.149672987354318,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77418",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Krotoszyn",
+    "lat": 51.91224752593021,
+    "lon": 17.462984821769503,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77469",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Krotoszyn",
+    "to": "Poznań Główny",
+    "lat": 51.75904051883005,
+    "lon": 17.436560049644644,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79818/9",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Wągrowiec",
+    "lat": 52.42670338515067,
+    "lon": 16.976013551068,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79312",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Koło",
+    "lat": 52.244868129357705,
+    "lon": 18.513040137206335,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77908/9",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Wągrowiec",
+    "lat": 52.694663529921904,
+    "lon": 16.894828544811666,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79711 Poznańczyk",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Ostrów Wielkopolski",
+    "to": "Leszno",
+    "lat": 51.71969230748973,
+    "lon": 17.260450070556818,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79957",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Jarocin",
+    "to": "Gniezno",
+    "lat": 52.521569882736244,
+    "lon": 17.59775370364323,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79371",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Konin",
+    "to": "Poznań Główny",
+    "lat": 52.367847170809625,
+    "lon": 17.318520792681998,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "71140",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Łódź Kaliska",
+    "lat": 51.777561994866865,
+    "lon": 17.766887175530666,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "17305",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Kutno",
+    "to": "Poznań Główny",
+    "lat": 52.217628596490336,
+    "lon": 18.618552255144667,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77315",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Zbąszynek",
+    "lat": 52.306443977897864,
+    "lon": 16.35047273545342,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "70841",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Leszno",
+    "to": "Zbąszynek",
+    "lat": 52.098241407527,
+    "lon": 16.123012536283,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77467",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Łęka Opatowska",
+    "to": "Poznań Główny",
+    "lat": 52.31867503514267,
+    "lon": 17.016023359616963,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77284",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Gołańcz",
+    "to": "Wągrowiec",
+    "lat": 52.873887082172494,
+    "lon": 17.22001751900338,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77374",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Zbąszynek",
+    "to": "Poznań Główny",
+    "lat": 52.30307841397265,
+    "lon": 16.222070781011972,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "77714/5",
+    "agency": "Koleje Wielkopolskie",
+    "from": "Poznań Główny",
+    "to": "Mogilno",
+    "lat": 52.498303431813206,
+    "lon": 17.42269279195761,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1256",
+    "agency": "Leo Express",
+    "from": "Kraków Główny",
+    "to": "Praha hlavní nádraží",
+    "lat": 50.096054829275644,
+    "lon": 14.54669761490577,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1302/3",
+    "agency": "Leo Express",
+    "from": "Warszawa Wschodnia",
+    "to": "Kraków Główny",
+    "lat": 51.15447785349995,
+    "lon": 20.460989731670715,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1260",
+    "agency": "Leo Express",
+    "from": "Warszawa Wschodnia",
+    "to": "Praha hlavní nádraží",
+    "lat": 49.895046990241475,
+    "lon": 18.522302664171495,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "41414",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Częstochowa",
+    "to": "Łódź Fabryczna",
+    "lat": 51.16999043496042,
+    "lon": 19.490025964282502,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97623",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Widzew",
+    "to": "Zgierz",
+    "lat": 51.81949203953053,
+    "lon": 19.451798394615533,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11218/9",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Skierniewice",
+    "to": "Łódź Fabryczna",
+    "lat": 51.908801447331165,
+    "lon": 19.961132859132306,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97712",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Widzew",
+    "to": "Łowicz Główny",
+    "lat": 52.104744002302056,
+    "lon": 19.95466762392239,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1936/7",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Fabryczna",
+    "to": "Warszawa Wschodnia",
+    "lat": 51.942360283820676,
+    "lon": 20.11344188036079,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "12207",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Fabryczna",
+    "to": "Drzewica",
+    "lat": 51.481450158265524,
+    "lon": 20.25307925017255,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11516/7",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Fabryczna",
+    "to": "Skierniewice",
+    "lat": 51.76730766252762,
+    "lon": 19.500741200549193,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97767",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łowicz Główny",
+    "to": "Łódź Widzew",
+    "lat": 51.956402408213286,
+    "lon": 19.69191236169625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "9134/5",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Warszawa Wschodnia",
+    "to": "Łódź Fabryczna",
+    "lat": 51.84768592681768,
+    "lon": 19.97303877954703,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "21206",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Drzewica",
+    "to": "Łódź Fabryczna",
+    "lat": 51.729739102087706,
+    "lon": 19.736956765292295,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "14407",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Fabryczna",
+    "to": "Częstochowa",
+    "lat": 51.0240134797861,
+    "lon": 19.401104701846585,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97816/7",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Widzew",
+    "to": "Kutno",
+    "lat": 51.92292825465537,
+    "lon": 19.268395813781964,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "21368",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Skarżysko-Kamienna",
+    "to": "Łódź Fabryczna",
+    "lat": 51.160452201329996,
+    "lon": 20.45908325617519,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97866/7",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Płock",
+    "to": "Łódź Widzew",
+    "lat": 52.018042322276756,
+    "lon": 19.22287756423937,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15656/7 Borysek",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Widzew",
+    "to": "Poddębice",
+    "lat": 51.7264153691099,
+    "lon": 19.46321732638067,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "70304/5 Malta",
+    "agency": "PolRegio",
+    "from": "Zielona Góra Główna",
+    "to": "Poznań Główny",
+    "lat": 52.18876685343549,
+    "lon": 15.816129625840222,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55274/5",
+    "agency": "PolRegio",
+    "from": "Somonino",
+    "to": "Kościerzyna",
+    "lat": 54.22694162292653,
+    "lon": 18.088328760961577,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "22212",
+    "agency": "PolRegio",
+    "from": "Kielce Główne",
+    "to": "Skarżysko-Kamienna",
+    "lat": 50.98630310268889,
+    "lon": 20.79046438397005,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30963",
+    "agency": "PolRegio",
+    "from": "Rzeszów Główny",
+    "to": "Strzyżów nad Wisłokiem",
+    "lat": 49.968071515270594,
+    "lon": 21.92396797608202,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99480/1 Leśna",
+    "agency": "PolRegio",
+    "from": "Białystok",
+    "to": "Siedlce",
+    "lat": 52.460329834843606,
+    "lon": 23.085033265250424,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30680",
+    "agency": "PolRegio",
+    "from": "Piwniczna",
+    "to": "Nowy Sącz",
+    "lat": 49.452639961869295,
+    "lon": 20.708047994023296,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "96906/7",
+    "agency": "PolRegio",
+    "from": "Gdańsk Rębiechowo",
+    "to": "Kościerzyna",
+    "lat": 54.26616723525427,
+    "lon": 18.274320834351208,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15803",
+    "agency": "PolRegio",
+    "from": "Białystok",
+    "to": "Ełk",
+    "lat": 53.20347455417543,
+    "lon": 22.982851311772933,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "41208",
+    "agency": "PolRegio",
+    "from": "Częstochowa",
+    "to": "Łódź Fabryczna",
+    "lat": 51.63713607358045,
+    "lon": 19.75914246340342,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "22366",
+    "agency": "PolRegio",
+    "from": "Chełm",
+    "to": "Lublin Główny",
+    "lat": 51.15101238463687,
+    "lon": 22.9658505425215,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50485",
+    "agency": "PolRegio",
+    "from": "Gdańsk Wrzeszcz",
+    "to": "Gdynia Główna",
+    "lat": 54.399823463776556,
+    "lon": 18.583805299567853,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15204/5",
+    "agency": "PolRegio",
+    "from": "Łódź Kaliska",
+    "to": "Toruń Wschodni",
+    "lat": 52.05621097415112,
+    "lon": 19.19616506027852,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90722/3",
+    "agency": "PolRegio",
+    "from": "Elbląg",
+    "to": "Olsztyn Główny",
+    "lat": 53.91570529307524,
+    "lon": 19.888148798760238,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "24308/9",
+    "agency": "PolRegio",
+    "from": "Busko-Zdrój",
+    "to": "Częstochowa",
+    "lat": 50.865378214854445,
+    "lon": 20.316668972466665,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43606",
+    "agency": "PolRegio",
+    "from": "Bielsko-Biała Główna",
+    "to": "Kraków Główny",
+    "lat": 49.886596637064365,
+    "lon": 19.491315484897743,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88352",
+    "agency": "PolRegio",
+    "from": "Kostrzyn",
+    "to": "Krzyż",
+    "lat": 52.71738972407304,
+    "lon": 15.179607627686295,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87942 Kotwica",
+    "agency": "PolRegio",
+    "from": "Kołobrzeg",
+    "to": "Poznań Główny",
+    "lat": 52.5467443152722,
+    "lon": 16.826716738397085,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30678",
+    "agency": "PolRegio",
+    "from": "Krynica-Zdrój",
+    "to": "Tarnów",
+    "lat": 49.622895328857346,
+    "lon": 20.94663429043097,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50714",
+    "agency": "PolRegio",
+    "from": "Chojnice",
+    "to": "Tczew",
+    "lat": 53.95265513576392,
+    "lon": 18.327227394579236,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43604",
+    "agency": "PolRegio",
+    "from": "Bielsko-Biała Główna",
+    "to": "Kraków Główny",
+    "lat": 50.063186035287316,
+    "lon": 19.94787853628623,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88650/1",
+    "agency": "PolRegio",
+    "from": "Kołobrzeg",
+    "to": "Szczecin Główny",
+    "lat": 53.637804263960575,
+    "lon": 15.080516982067696,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90840/1",
+    "agency": "PolRegio",
+    "from": "Ełk",
+    "to": "Olsztyn Główny",
+    "lat": 53.88670720516019,
+    "lon": 22.215890791595072,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5354 Stadttore-Linie",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Bützow",
+    "lat": 53.75970657542841,
+    "lon": 12.49431557130682,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90307",
+    "agency": "PolRegio",
+    "from": "Gdynia Główna",
+    "to": "Hel",
+    "lat": 54.77395789719751,
+    "lon": 18.392596872030357,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "49004",
+    "agency": "PolRegio",
+    "from": "Angermünde",
+    "to": "Szczecin Główny",
+    "lat": 53.40125248535638,
+    "lon": 14.50559222858589,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "46606",
+    "agency": "PolRegio",
+    "from": "Angermünde",
+    "to": "Szczecin Główny",
+    "lat": 53.04187882829284,
+    "lon": 14.017486385617435,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60603",
+    "agency": "PolRegio",
+    "from": "Nysa",
+    "to": "Wrocław Główny",
+    "lat": 50.64959091292595,
+    "lon": 17.377713139528744,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "89540",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Kostrzyn",
+    "lat": 52.66552479897095,
+    "lon": 14.581647446763,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95868",
+    "agency": "PolRegio",
+    "from": "Malbork",
+    "to": "Grudziądz",
+    "lat": 53.98733694201966,
+    "lon": 19.0230125654518,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "32310/1",
+    "agency": "PolRegio",
+    "from": "Kraków Główny",
+    "to": "Ostrowiec Świętokrzyski",
+    "lat": 50.860364539219184,
+    "lon": 20.58615172923709,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "96216",
+    "agency": "PolRegio",
+    "from": "Gdańsk Osowa",
+    "to": "Gdańsk Wrzeszcz",
+    "lat": 54.35441652543107,
+    "lon": 18.540509723649933,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88324",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Piła Główna",
+    "lat": 53.348182942275834,
+    "lon": 15.0035603733625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "75314/5",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Bydgoszcz Główna",
+    "lat": 53.12689450788328,
+    "lon": 17.972402429466307,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "32206",
+    "agency": "PolRegio",
+    "from": "Kraków Główny",
+    "to": "Kielce Główne",
+    "lat": 50.30533224026194,
+    "lon": 20.021627479236756,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88626/7",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Kołobrzeg",
+    "lat": 53.56714725731133,
+    "lon": 14.853131850702,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5318 F7",
+    "agency": "PolRegio",
+    "from": "Zielona Góra Główna",
+    "to": "Görlitz",
+    "lat": 51.70860407758029,
+    "lon": 15.16099276543448,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50779",
+    "agency": "PolRegio",
+    "from": "Tczew",
+    "to": "Chojnice",
+    "lat": 53.91867700764636,
+    "lon": 18.243935956093612,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "14214/5",
+    "agency": "PolRegio",
+    "from": "Łódź Kaliska",
+    "to": "Częstochowa",
+    "lat": 51.589074203709835,
+    "lon": 19.723011665038,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "67151 Kocie Góry",
+    "agency": "PolRegio",
+    "from": "Wrocław Główny",
+    "to": "Poznań Główny",
+    "lat": 51.87294383944469,
+    "lon": 16.569375451764635,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "78943 Radew",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Kołobrzeg",
+    "lat": 54.145164385551666,
+    "lon": 15.703197237872295,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "71532",
+    "agency": "PolRegio",
+    "from": "Ostrów Wielkopolski",
+    "to": "Łódź Kaliska",
+    "lat": 51.70521873275382,
+    "lon": 17.966890386088146,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30538/9 Gubałówka",
+    "agency": "PolRegio",
+    "from": "Zakopane",
+    "to": "Kraków Główny",
+    "lat": 49.84891079114021,
+    "lon": 19.677387407867844,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95903",
+    "agency": "PolRegio",
+    "from": "Olsztyn Główny",
+    "to": "Braniewo",
+    "lat": 54.16598445050042,
+    "lon": 20.14407942116179,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "51206/7",
+    "agency": "PolRegio",
+    "from": "Inowrocław",
+    "to": "Kutno",
+    "lat": 52.86380013364153,
+    "lon": 18.34920512931912,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "57354/5 Tężnia",
+    "agency": "PolRegio",
+    "from": "Ciechocinek",
+    "to": "Poznań Główny",
+    "lat": 52.48935817896695,
+    "lon": 17.351678607176954,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5823 F7",
+    "agency": "PolRegio",
+    "from": "Görlitz",
+    "to": "Zielona Góra Główna",
+    "lat": 51.27007010864041,
+    "lon": 15.144166075654736,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "80222",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Koszalin",
+    "lat": 53.826490340135294,
+    "lon": 15.865095700395456,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55238/9",
+    "agency": "PolRegio",
+    "from": "Kościerzyna",
+    "to": "Somonino",
+    "lat": 54.194491031293055,
+    "lon": 18.005888647886017,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "22412",
+    "agency": "PolRegio",
+    "from": "Zamość Wschód",
+    "to": "Lublin Główny",
+    "lat": 51.06627527897676,
+    "lon": 23.176624237002525,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "42302/3",
+    "agency": "PolRegio",
+    "from": "Częstochowa",
+    "to": "Kielce Główne",
+    "lat": 50.83430871330774,
+    "lon": 19.909045061417295,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55372/3",
+    "agency": "PolRegio",
+    "from": "Gdańsk Rębiechowo",
+    "to": "Kartuzy",
+    "lat": 54.322418788289866,
+    "lon": 18.288745714571732,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "60747",
+    "agency": "PolRegio",
+    "from": "Zawadzkie",
+    "to": "Opole Główne",
+    "lat": 50.61296277359704,
+    "lon": 18.465591368211594,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "23602/3",
+    "agency": "PolRegio",
+    "from": "Lublin Główny",
+    "to": "Rzeszów Główny",
+    "lat": 50.06916845816166,
+    "lon": 21.989759483265836,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34609",
+    "agency": "PolRegio",
+    "from": "Kraków Główny",
+    "to": "Bielsko-Biała Główna",
+    "lat": 49.89389409313163,
+    "lon": 19.709304212701745,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "22934/5",
+    "agency": "PolRegio",
+    "from": "Łuków",
+    "to": "Lublin Główny",
+    "lat": 51.477979674892666,
+    "lon": 22.62022485427154,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30912",
+    "agency": "PolRegio",
+    "from": "Strzyżów nad Wisłokiem",
+    "to": "Rzeszów Główny",
+    "lat": 49.87106002782746,
+    "lon": 21.80527543644104,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59504",
+    "agency": "PolRegio",
+    "from": "Olsztyn Główny",
+    "to": "Działdowo",
+    "lat": 53.339322190586486,
+    "lon": 20.37506750503591,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90945",
+    "agency": "PolRegio",
+    "from": "Olsztyn Główny",
+    "to": "Ełk",
+    "lat": 53.77398130885006,
+    "lon": 20.513540758274,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "70312/3 Gęśnik",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Zielona Góra Główna",
+    "lat": 51.967853510950086,
+    "lon": 15.463022392965438,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90704/5",
+    "agency": "PolRegio",
+    "from": "Olsztyn Główny",
+    "to": "Elbląg",
+    "lat": 53.80926219793159,
+    "lon": 20.396267815384203,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "80393",
+    "agency": "PolRegio",
+    "from": "Krzyż",
+    "to": "Kostrzyn",
+    "lat": 52.854502172301814,
+    "lon": 15.682667568214073,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "64210/1",
+    "agency": "PolRegio",
+    "from": "Wrocław Główny",
+    "to": "Racibórz",
+    "lat": 50.48252438872459,
+    "lon": 18.03628883882363,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "46329",
+    "agency": "PolRegio",
+    "from": "Gliwice",
+    "to": "Opole Główne",
+    "lat": 50.587273422111366,
+    "lon": 18.04870322314075,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "96313",
+    "agency": "PolRegio",
+    "from": "Gdańsk Wrzeszcz",
+    "to": "Gdańsk Osowa",
+    "lat": 54.35900336035738,
+    "lon": 18.560939400623738,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88676",
+    "agency": "PolRegio",
+    "from": "Kołobrzeg",
+    "to": "Słupsk",
+    "lat": 54.208265179916154,
+    "lon": 15.955351965616158,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "64640",
+    "agency": "PolRegio",
+    "from": "Kłodzko Miasto",
+    "to": "Kędzierzyn-Koźle",
+    "lat": 50.48727104838222,
+    "lon": 16.990242742605556,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58327",
+    "agency": "PolRegio",
+    "from": "Chojnice",
+    "to": "Piła Główna",
+    "lat": 53.16387963182217,
+    "lon": 16.778656956359168,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30456",
+    "agency": "PolRegio",
+    "from": "Przemyśl Główny",
+    "to": "Rzeszów Główny",
+    "lat": 49.938288501838066,
+    "lon": 22.829783033361934,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5356 Stadttore-Linie",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Bützow",
+    "lat": 53.50633028176587,
+    "lon": 14.037803693036366,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88933",
+    "agency": "PolRegio",
+    "from": "Chojnice",
+    "to": "Słupsk",
+    "lat": 53.68264305628906,
+    "lon": 16.91658512386669,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79510",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Rawicz",
+    "lat": 51.88618758531756,
+    "lon": 16.568416684061955,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "46256/7",
+    "agency": "PolRegio",
+    "from": "Racibórz",
+    "to": "Wrocław Główny",
+    "lat": 50.61737594382422,
+    "lon": 17.96995615342,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55549",
+    "agency": "PolRegio",
+    "from": "Kaliska Kujawskie",
+    "to": "Bydgoszcz Główna",
+    "lat": 52.805502289710915,
+    "lon": 18.863184165564626,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "46544/5",
+    "agency": "PolRegio",
+    "from": "Lubliniec",
+    "to": "Wrocław Główny",
+    "lat": 51.01975650563618,
+    "lon": 17.99592475449087,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34308/9 Karolinka",
+    "agency": "PolRegio",
+    "from": "Tarnów",
+    "to": "Katowice",
+    "lat": 49.98978279529239,
+    "lon": 20.362739987056813,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "42902",
+    "agency": "PolRegio",
+    "from": "Sosnowiec Dańdówka",
+    "to": "Kielce Główne",
+    "lat": 50.63736209976661,
+    "lon": 20.254506715649363,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88311",
+    "agency": "PolRegio",
+    "from": "Piła Główna",
+    "to": "Szczecin Główny",
+    "lat": 53.37929982736453,
+    "lon": 14.799774588434875,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "96958/9",
+    "agency": "PolRegio",
+    "from": "Kościerzyna",
+    "to": "Gdańsk Rębiechowo",
+    "lat": 54.23548019150054,
+    "lon": 18.194290232904315,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5386",
+    "agency": "PolRegio",
+    "from": "Zielona Góra Główna",
+    "to": "Frankfurt (Oder)",
+    "lat": 52.26093442282859,
+    "lon": 14.940142551680257,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "80247 Ina",
+    "agency": "PolRegio",
+    "from": "Słupsk",
+    "to": "Szczecin Główny",
+    "lat": 54.44148376867236,
+    "lon": 16.980780007173532,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30454",
+    "agency": "PolRegio",
+    "from": "Przemyśl Główny",
+    "to": "Rzeszów Główny",
+    "lat": 50.05949145247766,
+    "lon": 22.07417720775099,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "34241",
+    "agency": "PolRegio",
+    "from": "Kozłów",
+    "to": "Sosnowiec Dańdówka",
+    "lat": 50.397672236362965,
+    "lon": 19.817823426441777,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "76108/9 Kamieńczyk",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Szklarska Poręba Górna",
+    "lat": 50.85176467857941,
+    "lon": 15.610211694267155,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87552 Pliszka",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Zielona Góra Główna",
+    "lat": 52.0383101732859,
+    "lon": 15.379063006466454,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "88247 Brzeźniak",
+    "agency": "PolRegio",
+    "from": "Szczecinek",
+    "to": "Szczecin Główny",
+    "lat": 53.5207080543239,
+    "lon": 15.722105250490895,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55607",
+    "agency": "PolRegio",
+    "from": "Aleksandrów Kujawski",
+    "to": "Ciechocinek",
+    "lat": 52.87448487102134,
+    "lon": 18.707781913176,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "89758/9",
+    "agency": "PolRegio",
+    "from": "Świnoujście Port",
+    "to": "Szczecin Główny",
+    "lat": 53.45730032191395,
+    "lon": 14.77956942440338,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "96512/3",
+    "agency": "PolRegio",
+    "from": "Gdańsk Wrzeszcz",
+    "to": "Somonino",
+    "lat": 54.32152497690292,
+    "lon": 18.29454129204773,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "78341",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Szczecin Główny",
+    "lat": 52.830675434865526,
+    "lon": 16.14156939398579,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10054/5 Łomżyczka",
+    "agency": "PolRegio",
+    "from": "Białystok",
+    "to": "Ostrołęka",
+    "lat": 53.00412272194689,
+    "lon": 22.908329283443553,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "33432/3",
+    "agency": "PolRegio",
+    "from": "Kraków Główny",
+    "to": "Bochnia",
+    "lat": 50.08911445291906,
+    "lon": 20.14955310182382,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "43056/7",
+    "agency": "PolRegio",
+    "from": "Katowice",
+    "to": "Kraków Płaszów",
+    "lat": 50.1048068506029,
+    "lon": 19.833742063312634,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87340",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Poznań Główny",
+    "lat": 53.09295999529246,
+    "lon": 15.514382712448901,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "32404",
+    "agency": "PolRegio",
+    "from": "Dębica",
+    "to": "Tarnobrzeg",
+    "lat": 50.447357035454594,
+    "lon": 21.52439262204967,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90222/3",
+    "agency": "PolRegio",
+    "from": "Bydgoszcz Główna",
+    "to": "Jabłonowo Pomorskie",
+    "lat": 53.26401516650427,
+    "lon": 18.980791502317807,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "15202/3",
+    "agency": "PolRegio",
+    "from": "Łódź Kaliska",
+    "to": "Bydgoszcz Główna",
+    "lat": 52.906619315176094,
+    "lon": 18.693302118345493,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90410",
+    "agency": "PolRegio",
+    "from": "Hel",
+    "to": "Gdynia Główna",
+    "lat": 54.66475888926671,
+    "lon": 18.414663618400397,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "30507 Janosik",
+    "agency": "PolRegio",
+    "from": "Kraków Główny",
+    "to": "Zakopane",
+    "lat": 49.82938403986731,
+    "lon": 19.64449272751409,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55318/9",
+    "agency": "PolRegio",
+    "from": "Kartuzy",
+    "to": "Gdańsk Rębiechowo",
+    "lat": 54.320407936808984,
+    "lon": 18.252622955198667,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "78510/1 Regalica",
+    "agency": "PolRegio",
+    "from": "Zielona Góra Główna",
+    "to": "Słupsk",
+    "lat": 53.363440589471914,
+    "lon": 14.58458617120575,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "49007",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Angermünde",
+    "lat": 53.297301196753274,
+    "lon": 14.365493896001498,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "46609",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Angermünde",
+    "lat": 53.4072171344964,
+    "lon": 14.520880528567446,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5357 Stadttore-Linie",
+    "agency": "PolRegio",
+    "from": "Bützow",
+    "to": "Szczecin Główny",
+    "lat": 53.56276238839328,
+    "lon": 13.308302881788642,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87510/1 Regalica",
+    "agency": "PolRegio",
+    "from": "Słupsk",
+    "to": "Zielona Góra Główna",
+    "lat": 53.40216234587184,
+    "lon": 14.585641857544456,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90736/7",
+    "agency": "PolRegio",
+    "from": "Olsztyn Główny",
+    "to": "Iława Główna",
+    "lat": 53.77463914958683,
+    "lon": 20.459150914699666,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "96564/5",
+    "agency": "PolRegio",
+    "from": "Somonino",
+    "to": "Gdańsk Wrzeszcz",
+    "lat": 54.327231837177834,
+    "lon": 18.22692260592573,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79400",
+    "agency": "PolRegio",
+    "from": "Poznań Główny",
+    "to": "Ostrów Wielkopolski",
+    "lat": 52.117145776684374,
+    "lon": 17.316842320576615,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "23203",
+    "agency": "PolRegio",
+    "from": "Kielce Główne",
+    "to": "Kraków Główny",
+    "lat": 50.14877345854649,
+    "lon": 20.092379490072986,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "20306",
+    "agency": "PolRegio",
+    "from": "Kielce Główne",
+    "to": "Skarżysko-Kamienna",
+    "lat": 50.962220565517825,
+    "lon": 20.603678576130374,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5821 F7",
+    "agency": "PolRegio",
+    "from": "Görlitz",
+    "to": "Zielona Góra Główna",
+    "lat": 51.8588206735903,
+    "lon": 15.294570774040274,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "33153 Dolina Popradu",
+    "agency": "PolRegio",
+    "from": "Kraków Główny",
+    "to": "Krynica-Zdrój",
+    "lat": 49.345884035066106,
+    "lon": 20.858757086716906,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5826 F7",
+    "agency": "PolRegio",
+    "from": "Zielona Góra Główna",
+    "to": "Görlitz",
+    "lat": 51.30753182540564,
+    "lon": 15.195359999194599,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "89708/9",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Świnoujście Port",
+    "lat": 53.920903660012186,
+    "lon": 14.440331824250023,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5161",
+    "agency": "PolRegio",
+    "from": "Berlin-Lichtenberg",
+    "to": "Kostrzyn",
+    "lat": 52.56485295409234,
+    "lon": 14.411060709656494,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55665",
+    "agency": "PolRegio",
+    "from": "Bydgoszcz Główna",
+    "to": "Laskowice Pomorskie",
+    "lat": 53.34114387119581,
+    "lon": 18.21221098370526,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10415",
+    "agency": "PolRegio",
+    "from": "Czeremcha",
+    "to": "Białystok",
+    "lat": 52.61108882390285,
+    "lon": 23.287901998009605,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "64546/7",
+    "agency": "PolRegio",
+    "from": "Wrocław Główny",
+    "to": "Lubliniec",
+    "lat": 50.96791527790486,
+    "lon": 18.22326658133545,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87564/5",
+    "agency": "PolRegio",
+    "from": "Gorzów Wielkopolski",
+    "to": "Zielona Góra Główna",
+    "lat": 52.152870643571624,
+    "lon": 15.754335925077585,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "22309",
+    "agency": "PolRegio",
+    "from": "Lublin Główny",
+    "to": "Chełm",
+    "lat": 51.12385709860991,
+    "lon": 23.121034058196667,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "17505",
+    "agency": "PolRegio",
+    "from": "Łódź Kaliska",
+    "to": "Poznań Główny",
+    "lat": 51.7357873096035,
+    "lon": 18.124122846231913,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95831",
+    "agency": "PolRegio",
+    "from": "Grudziądz",
+    "to": "Malbork",
+    "lat": 53.4839324467614,
+    "lon": 18.783031690539698,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58050/1 Kuracjusz",
+    "agency": "PolRegio",
+    "from": "Ciechocinek",
+    "to": "Kołobrzeg",
+    "lat": 54.020827663724205,
+    "lon": 15.948565184751748,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "89740/1",
+    "agency": "PolRegio",
+    "from": "Szczecin Główny",
+    "to": "Port Lotniczy Szczecin Goleniów",
+    "lat": 53.39520704588629,
+    "lon": 14.603076232630654,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "58921",
+    "agency": "PolRegio",
+    "from": "Bydgoszcz Główna",
+    "to": "Kołobrzeg",
+    "lat": 53.12037426136508,
+    "lon": 16.83299931598823,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "79553",
+    "agency": "PolRegio",
+    "from": "Leszno",
+    "to": "Poznań Główny",
+    "lat": 52.19802289381943,
+    "lon": 16.812582223376953,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "5164",
+    "agency": "PolRegio",
+    "from": "Kostrzyn",
+    "to": "Berlin-Lichtenberg",
+    "lat": 52.54217556926703,
+    "lon": 14.236853393858468,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "87686",
+    "agency": "PolRegio",
+    "from": "Krzyż",
+    "to": "Poznań Główny",
+    "lat": 52.66408245639266,
+    "lon": 16.48899087637193,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "1014",
+    "agency": "RegioJet",
+    "from": "Warszawa Wschodnia",
+    "to": "Rybnik",
+    "lat": 50.30278494669774,
+    "lon": 19.21651398870137,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50638/9",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Elbląg",
+    "to": "Gdynia Chylonia",
+    "lat": 54.14452850150957,
+    "lon": 19.404644084184234,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59748",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Wejherowo",
+    "to": "Gdańsk Śródmieście",
+    "lat": 54.52427398005179,
+    "lon": 18.520772270136852,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95743",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdańsk Śródmieście",
+    "to": "Wejherowo",
+    "lat": 54.51290129579809,
+    "lon": 18.53295237025691,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50606/7",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdynia Chylonia",
+    "to": "Elbląg",
+    "lat": 54.163001428040154,
+    "lon": 18.718111475999443,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "85210",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Słupsk",
+    "to": "Tczew",
+    "lat": 54.557522090201026,
+    "lon": 17.809142836907625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50608/9",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdynia Chylonia",
+    "to": "Elbląg",
+    "lat": 54.4782356174005,
+    "lon": 18.547828568371834,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59744",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Wejherowo",
+    "to": "Gdańsk Śródmieście",
+    "lat": 54.34719749050525,
+    "lon": 18.644207530050416,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59746",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Wejherowo",
+    "to": "Gdańsk Śródmieście",
+    "lat": 54.421233201965556,
+    "lon": 18.568241455571666,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "85208/9",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Słupsk",
+    "to": "Elbląg",
+    "lat": 54.07104360668108,
+    "lon": 19.257712473315813,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59750",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Wejherowo",
+    "to": "Gdańsk Śródmieście",
+    "lat": 54.586948313655185,
+    "lon": 18.363573759985,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "50636/7",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Elbląg",
+    "to": "Gdynia Chylonia",
+    "lat": 54.23268298812094,
+    "lon": 18.648161406146222,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55302",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdynia Chylonia",
+    "to": "Laskowice Pomorskie",
+    "lat": 53.56987722074236,
+    "lon": 18.590948375249454,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95741",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdańsk Śródmieście",
+    "to": "Wejherowo",
+    "lat": 54.565297968317125,
+    "lon": 18.3938092960127,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "80434",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Ustka Uroczysko",
+    "to": "Słupsk",
+    "lat": 54.54456037917186,
+    "lon": 16.904393731487193,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "55328",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdynia Chylonia",
+    "to": "Tczew",
+    "lat": 54.32990824238866,
+    "lon": 18.63617559808943,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59752",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Wejherowo",
+    "to": "Gdańsk Śródmieście",
+    "lat": 54.602848311407826,
+    "lon": 18.26055605141239,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "95745",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Gdańsk Śródmieście",
+    "to": "Wejherowo",
+    "lat": 54.404945621130004,
+    "lon": 18.574332149049205,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10830/1",
+    "agency": "SKM Warszawa",
+    "from": "Sulejówek Miłosna",
+    "to": "Warszawa Lotnisko Chopina",
+    "lat": 52.25507279016758,
+    "lon": 21.203654488637625,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99324/5",
+    "agency": "SKM Warszawa",
+    "from": "Warszawa Wawer",
+    "to": "Pruszków",
+    "lat": 52.18622399393296,
+    "lon": 20.853780283181603,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99226/7",
+    "agency": "SKM Warszawa",
+    "from": "Pruszków",
+    "to": "Warszawa Wawer",
+    "lat": 52.24775244148698,
+    "lon": 21.111415319255155,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10828/9",
+    "agency": "SKM Warszawa",
+    "from": "Sulejówek Miłosna",
+    "to": "Warszawa Lotnisko Chopina",
+    "lat": 52.20583499777621,
+    "lon": 20.942107438171583,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99326/7",
+    "agency": "SKM Warszawa",
+    "from": "Otwock",
+    "to": "Pruszków",
+    "lat": 52.25401633408358,
+    "lon": 21.073025359602358,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99228/9",
+    "agency": "SKM Warszawa",
+    "from": "Pruszków",
+    "to": "Otwock",
+    "lat": 52.20248514465833,
+    "lon": 20.904044529945836,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99224/5",
+    "agency": "SKM Warszawa",
+    "from": "Pruszków",
+    "to": "Otwock",
+    "lat": 52.162194630085025,
+    "lon": 21.210505481982523,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11362/3",
+    "agency": "SKM Warszawa",
+    "from": "Legionowo",
+    "to": "Warszawa Lotnisko Chopina",
+    "lat": 52.385647072240545,
+    "lon": 20.952740824657788,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "97226/7",
+    "agency": "SKM Warszawa",
+    "from": "Warszawa Lotnisko Chopina",
+    "to": "Sulejówek Miłosna",
+    "lat": 52.22772149875968,
+    "lon": 21.000067167523795,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "98364/5",
+    "agency": "SKM Warszawa",
+    "from": "Warszawa Lotnisko Chopina",
+    "to": "Legionowo",
+    "lat": 52.25623126041639,
+    "lon": 21.05184964013356,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11202/3",
+    "agency": "SKM Warszawa",
+    "from": "Zegrze Południowe",
+    "to": "Piaseczno",
+    "lat": 52.35714956008161,
+    "lon": 20.972543497501608,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99428/9",
+    "agency": "SKM Warszawa",
+    "from": "Piaseczno",
+    "to": "Zegrze Południowe",
+    "lat": 52.25672217926367,
+    "lon": 20.97745006925264,
+    "delay": null,
+    "type": "Pasażerski"
+  }
+]
