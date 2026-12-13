@@ -295,7 +295,9 @@ function showTrains(trains) {
   list.innerHTML = '';
 
   trains.forEach(train => {
-    const color = train.type === 'freight' ? '#ef4444' : '#2585ff';
+  const color = ['Towarowy', 'freight'].includes(train.type)
+  ? '#F0B45A'
+  : '#35D6A0';
 
     const marker = L.circleMarker(
       [train.lat, train.lon],
@@ -310,8 +312,8 @@ function showTrains(trains) {
 
     marker.bindPopup(`
       <b>${train.number || 'Brak numeru'}</b><br>
-      ${train.operator || 'Brak przewoźnika'}<br>
-      ${train.route || 'Brak trasy'}<br>
+      ${train.agency || 'Brak przewoźnika'}<br>
+      ${train.from || '?'} → ${train.to || '?'}<br>
       ${train.delay ?? 'Brak danych o opóźnieniu'}
     `);
 
@@ -336,7 +338,43 @@ function showTrains(trains) {
     list.appendChild(row);
   });
 }
+// POBIERANIE POCIĄGÓW Z PLIKU JSON
 
+async function loadTrainData() {
+    try {
+        const response = await fetch(
+            './data/trains.json?v=' + Date.now(),
+            { cache: 'no-store' }
+        );
+
+        if (!response.ok) {
+            throw new Error('Nie udało się pobrać danych');
+        }
+
+        const data = await response.json();
+
+        const normalizedTrains = data.map(train => ({
+            ...train,
+            type: String(train.type).toLowerCase().includes('towar')
+                ? 'freight'
+                : 'passenger',
+            agency: train.agency,
+            from: train.from,
+            to: train.to,
+            delay: train.delay
+        }));
+
+        showTrains(normalizedTrains);
+
+        console.log('Pobrano pociągi:', normalizedTrains.length);
+
+    } catch (error) {
+        console.error('Błąd pobierania pociągów:', error);
+    }
+}
+
+loadTrainData();
+setInterval(loadTrainData, 60000);
 function searchTrain() {
   const value = document.getElementById('searchInput')
     .value.toLowerCase().trim();
