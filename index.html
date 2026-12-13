@@ -409,7 +409,78 @@ function saveKey() {
   document.getElementById('apiMessage').textContent =
     'Klucz zapisany w tej sesji. API wymaga jeszcze skonfigurowania.';
 }
+// ANIMACJA POCIĄGÓW PO TORACH
+function animateTrains() {
+    if (!railwayLayer || !trainMarkers.length) return;
 
+    const lines = [];
+
+    function collectLines(latlngs) {
+        if (!latlngs || !latlngs.length) return;
+
+        if (latlngs[0] && typeof latlngs[0].lat === 'number') {
+            if (latlngs.length > 1) lines.push(latlngs);
+        } else {
+            latlngs.forEach(collectLines);
+        }
+    }
+
+    railwayLayer.eachLayer(layer => {
+        if (layer.getLatLngs) {
+            collectLines(layer.getLatLngs());
+        }
+    });
+
+    if (!lines.length) return;
+
+    trainMarkers.forEach(marker => {
+        if (!marker._animation) {
+            const position = marker.getLatLng();
+            let bestLine = null;
+            let bestIndex = 0;
+            let bestDistance = Infinity;
+
+            lines.forEach(line => {
+                line.forEach((point, index) => {
+                    const distance =
+                        Math.pow(point.lat - position.lat, 2) +
+                        Math.pow(point.lng - position.lng, 2);
+
+                    if (distance < bestDistance) {
+                        bestDistance = distance;
+                        bestLine = line;
+                        bestIndex = index;
+                    }
+                });
+            });
+
+            if (bestLine) {
+                marker._animation = {
+                    line: bestLine,
+                    index: bestIndex,
+                    direction: 1
+                };
+            }
+        }
+
+        const animation = marker._animation;
+        if (!animation) return;
+
+        animation.index += animation.direction;
+
+        if (animation.index >= animation.line.length - 1) {
+            animation.direction = -1;
+        }
+
+        if (animation.index <= 0) {
+            animation.direction = 1;
+        }
+
+        marker.setLatLng(animation.line[animation.index]);
+    });
+}
+
+setInterval(animateTrains, 500);
 </script>
 </body>
 </html>
