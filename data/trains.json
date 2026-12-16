@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "number": "902",
+    "agency": "Koleje Mazowieckie",
+    "from": "Lotnisko Modlin",
+    "to": "Modlin",
+    "lat": 52.44042910867076,
+    "lon": 20.698277847665732,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19112/3 Tuwim (P95)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Centralna",
+    "to": "Łódź Fabryczna",
+    "lat": 51.7614437264872,
+    "lon": 19.555785552184325,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10701",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wileńska",
+    "to": "Tłuszcz",
+    "lat": 52.395881850325424,
+    "lon": 21.352888620105563,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99860",
+    "agency": "Koleje Mazowieckie",
+    "from": "Nasielsk",
+    "to": "Warszawa Zachodnia (Peron 9)",
+    "lat": 52.25424029125218,
+    "lon": 20.9669422215012,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19801",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia",
+    "to": "Mińsk Mazowiecki",
+    "lat": 52.17898542670609,
+    "lon": 21.52703236140194,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40136/7",
+    "agency": "Koleje Śląskie",
+    "from": "Częstochowa",
+    "to": "Tarnowskie Góry",
+    "lat": 50.77948551067466,
+    "lon": 19.161799619491255,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11446/7 Nocna Warta",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Fabryczna",
+    "to": "Sieradz",
+    "lat": 51.60944622753913,
+    "lon": 18.871121431147394,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "59702",
+    "agency": "PKP SKM Trójmiasto",
+    "from": "Wejherowo",
+    "to": "Gdańsk Główny",
+    "lat": 54.60572435590396,
+    "lon": 18.22969476724176,
+    "delay": null,
+    "type": "Pasażerski"
+  }
+]
