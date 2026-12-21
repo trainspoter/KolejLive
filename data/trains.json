@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "number": "19112/3 Tuwim (P95)",
+    "agency": "PKP Intercity",
+    "from": "Warszawa Centralna",
+    "to": "Łódź Fabryczna",
+    "lat": 51.990886144770414,
+    "lon": 20.261679146924813,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19440/1",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Sochaczew",
+    "lat": 52.20579233828751,
+    "lon": 20.739403473132377,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11254/5",
+    "agency": "Koleje Mazowieckie",
+    "from": "Czachówek Południowy",
+    "to": "Warszawa Gdańska",
+    "lat": 52.21661194600093,
+    "lon": 20.9502221452661,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19601",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia (Peron 9)",
+    "to": "Nasielsk",
+    "lat": 52.42684117993921,
+    "lon": 20.709177951804335,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "10921",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wileńska",
+    "to": "Małkinia",
+    "lat": 52.52101718335438,
+    "lon": 21.65583139285153,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19300/1",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Wschodnia",
+    "to": "Grodzisk Mazowiecki",
+    "lat": 52.17711614465015,
+    "lon": 20.82596602621653,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "19801",
+    "agency": "Koleje Mazowieckie",
+    "from": "Warszawa Zachodnia",
+    "to": "Mińsk Mazowiecki",
+    "lat": 52.258476739370835,
+    "lon": 21.085374252027723,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "99860",
+    "agency": "Koleje Mazowieckie",
+    "from": "Nasielsk",
+    "to": "Warszawa Zachodnia (Peron 9)",
+    "lat": 52.42741110111698,
+    "lon": 20.705228853191727,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "40130/1",
+    "agency": "Koleje Śląskie",
+    "from": "Tarnowskie Góry",
+    "to": "Częstochowa",
+    "lat": 50.485458617855265,
+    "lon": 19.293038334273362,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "11446/7 Nocna Warta",
+    "agency": "Łódzka Kolej Aglomeracyjna",
+    "from": "Łódź Fabryczna",
+    "to": "Sieradz",
+    "lat": 51.67170573084849,
+    "lon": 19.342975557261752,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "39628/9",
+    "agency": "PolRegio",
+    "from": "Jasionka Lotnisko",
+    "to": "Rzeszów Główny",
+    "lat": 50.04355948309625,
+    "lon": 21.997711473420466,
+    "delay": null,
+    "type": "Pasażerski"
+  },
+  {
+    "number": "90323",
+    "agency": "PolRegio",
+    "from": "Gdynia Główna",
+    "to": "Władysławowo",
+    "lat": 54.77698390532147,
+    "lon": 18.392821093230964,
+    "delay": null,
+    "type": "Pasażerski"
+  }
+]
